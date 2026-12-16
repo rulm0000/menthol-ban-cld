@@ -1,0 +1,577 @@
+{
+ "ban-motivations": [
+  {
+   "n": 1,
+   "orig_title": "Impact of Flavor Preference",
+   "orig_text": "Studies show that the use of menthol cigarettes is associated with an increased strength of preference for flavored products, which in turn may reinforce (R1) the use of menthol cigarettes [6, 112, 36, 45, 71, 82, 90, 94, 98].\n\nWhen menthol smokers were asked to switch to non-menthol cigarettes with the same amount of nicotine, they reported significantly fewer cigarettes smoked per day [6, 55, 71]. This suggests that removing menthol reduces the reinforcing value of the cigarettes [6, 55, 71].",
+   "title": "Impact of Flavor Preference",
+   "text": "Studies show that the use of menthol cigarettes is associated with an increased strength of preference for flavored products, which in turn may reinforce (R1) the use of menthol cigarettes [6, 112, 36, 45, 71, 82, 90, 94, 98].\n\nWhen menthol smokers were asked to switch to non-menthol cigarettes with the same amount of nicotine, they reported significantly fewer cigarettes smoked per day [6, 55, 71]. This suggests that removing menthol reduces the reinforcing value of the cigarettes [6, 55, 71].",
+   "new": [
+    "Menthol use → Strength of preference for flavored products",
+    "Strength of preference for flavored products → Menthol use"
+   ],
+   "gone": [],
+   "loops": "R1 → R1",
+   "notes": [],
+   "changed": false
+  },
+  {
+   "n": 2,
+   "orig_title": "Impact of Minty Taste/Cooling Sensation",
+   "orig_text": "Menthol cigarettes have a minty taste and a cooling sensation for the throat, which in turn reduces the harshness of cigarette smoking and may also reinforce menthol cigarette use (R2).\n\nMenthol, whether naturally derived or manufactured, possesses local anesthetic properties and activates the TRPM8 cold/menthol receptor in sensory neurons found in the airways [45, 48, 50]. This creates a cooling and soothing sensation in the throat and airways [83, 48, 94].\n\nThis cooling effect masks the harshness and irritation of inhaled tobacco smoke [6, 17, 26, 45, 73, 94, 95]. Smokers describe non-menthol cigarettes as \"strong, harsh, and 'gross'\" [90], and that smoking non-menthol cigarettes \"feels unnatural and you start kinda choking\" [90], or causes them to \"cough\" [90]. In contrast, menthol cigarettes are perceived as \"minty,' 'cool,' 'fresh,' and 'refreshing,'\" [90] making them \"smoother' and 'easier to inhale'\" [90].",
+   "title": "Impact of Minty Taste/Cooling Sensation",
+   "text": "Menthol cigarettes have a minty taste and a cooling sensation for the throat, which in turn reduces the harshness of cigarette smoking and may also reinforce menthol cigarette use (R2).\n\nMenthol, whether naturally derived or manufactured, possesses local anesthetic properties and activates the TRPM8 cold/menthol receptor in sensory neurons found in the airways [45, 48, 50]. This creates a cooling and soothing sensation in the throat and airways [83, 48, 94].\n\nThis cooling effect masks the harshness and irritation of inhaled tobacco smoke [6, 17, 26, 45, 73, 94, 95]. Smokers describe non-menthol cigarettes as \"strong, harsh, and 'gross'\" [90], and that smoking non-menthol cigarettes \"feels unnatural and you start kinda choking\" [90], or causes them to \"cough\" [90]. In contrast, menthol cigarettes are perceived as \"minty,' 'cool,' 'fresh,' and 'refreshing,'\" [90] making them \"smoother' and 'easier to inhale'\" [90].",
+   "new": [
+    "Menthol use → Cooling sensation and minty taste",
+    "Cooling sensation and minty taste → Harshness of smoking",
+    "Harshness of smoking → Menthol use"
+   ],
+   "gone": [],
+   "loops": "R1 → R1, R2 → R2",
+   "notes": [
+    "Arrow Menthol use → Cooling sensation and minty taste: Kumu showed Same, dotted; revised diagram shows No direct evidence, dotted.",
+    "Arrow Harshness of smoking → Menthol use: Kumu showed Opposite, -2; revised diagram shows Opposite, -1."
+   ],
+   "changed": false
+  },
+  {
+   "n": 3,
+   "orig_title": "Menthol Enables Deeper Inhalation",
+   "orig_text": "Studies demonstrate that the cooling sensation and minty taste of menthol cigarettes allows users to inhale smoke more deeply, potentially leading to a more rapid and intense delivery of nicotine [90, 126, 71, 45, 98].\n\nSome participants reported, \"you don’t even feel like you’re inhaling smoke. It’s like ice in your mouth, and I just like that\" [90].",
+   "title": "Menthol Enables Deeper Inhalation",
+   "text": "Studies demonstrate that the cooling sensation and minty taste of menthol cigarettes allows users to inhale smoke more deeply, potentially leading to a more rapid and intense delivery of nicotine [90, 126, 71, 45, 98].\n\nSome participants reported, \"you don’t even feel like you’re inhaling smoke. It’s like ice in your mouth, and I just like that\" [90].",
+   "new": [
+    "Cooling sensation and minty taste → Ability to inhale more deeply, feel more effects and faster"
+   ],
+   "gone": [],
+   "loops": "R1 → R1, R2 → R2",
+   "notes": [],
+   "changed": false
+  },
+  {
+   "n": 4,
+   "orig_title": "Impact of Nicotine Dependence on Menthol Use",
+   "orig_text": "The perceived smoothness allows users to inhale smoke more deeply and hold it longer [34, 88]. This can lead to a more rapid and intense delivery of nicotine to the brain and potentially greater systemic nicotine exposure by affecting nicotine metabolism [9].\n\nThis enhanced nicotine delivery contributes to higher levels of nicotine dependence among menthol smokers compared to non-menthol smokers [9, 34, 30, 36, 71, 79, 82, 97, 45], which can reinforce menthol use (R4, R5).",
+   "title": "Impact of Nicotine Dependence on Menthol Use",
+   "text": "The perceived smoothness allows users to inhale smoke more deeply and hold it longer [34, 88]. This can lead to a more rapid and intense delivery of nicotine to the brain and potentially greater systemic nicotine exposure by affecting nicotine metabolism [9].\n\nThis enhanced nicotine delivery contributes to higher levels of nicotine dependence among menthol smokers compared to non-menthol smokers [9, 34, 30, 36, 71, 79, 82, 97, 45], which can reinforce menthol use (R4, R5).",
+   "new": [
+    "Menthol use → Number of nicotinic receptors in the brain",
+    "Number of nicotinic receptors in the brain → Nicotine Dependence",
+    "Ability to inhale more deeply, feel more effects and faster → Nicotine Dependence",
+    "Nicotine Dependence → Menthol use"
+   ],
+   "gone": [],
+   "loops": "R1 → R1, R2 → R2, R4 → R4, R5 → R5",
+   "notes": [
+    "Arrow Nicotine Dependence → Menthol use: Kumu showed Same, 9.5; revised diagram shows Same, 6.5."
+   ],
+   "changed": false
+  },
+  {
+   "n": 5,
+   "orig_title": "Nicotine Dependence Impedes Quitting",
+   "orig_text": "Individuals with higher nicotine dependence have been shown to have lower odds of expressing intentions to quit if menthol were banned [30]. For instance, one study found that intentions to completely quit tobacco use in the event of a menthol ban were least prevalent (44.5%) among menthol smokers who smoked a pack or more per day [88].\n\nSmokers with higher nicotine dependence are also more likely to report intentions to seek illicit menthol cigarette if they are banned [94, 96].",
+   "title": "Nicotine Dependence Impedes Quitting",
+   "text": "Individuals with higher nicotine dependence have been shown to have lower odds of expressing intentions to quit if menthol were banned [30]. For instance, one study found that intentions to completely quit tobacco use in the event of a menthol ban were least prevalent (44.5%) among menthol smokers who smoked a pack or more per day [88].\n\nSmokers with higher nicotine dependence are also more likely to report intentions to seek illicit menthol cigarette if they are banned [94, 96].",
+   "new": [
+    "Menthol cigarette users quitting altogether → Menthol use",
+    "Quit Attempts → Menthol cigarette users quitting altogether",
+    "Quit Attempts → Intentions to Quit",
+    "Intentions to Quit → Quit Attempts",
+    "Nicotine Dependence → Intentions to Quit",
+    "Nicotine Dependence → Menthol cigarette users quitting altogether"
+   ],
+   "gone": [],
+   "loops": "R1 → R1, R2 → R2, R4 → R4, R5 → R5, R6 → R6",
+   "notes": [
+    "Arrow Nicotine Dependence → Intentions to Quit: Kumu showed Opposite, -5; revised diagram shows Opposite, -7."
+   ],
+   "changed": false
+  },
+  {
+   "n": 6,
+   "orig_title": "Menthol Use Leads to Early Smoking Intiation",
+   "orig_text": "Studies show that young adults who use menthol cigarettes exhibit heavier smoking patterns and greater nicotine dependence during adolescence [30, 32, 36, 79, 88, 97].\nThe reduced harshness and improved appeal of menthol cigarettes are critical for facilitating smoking initiation, particularly among youth and new smokers [6, 7, 17, 26, 42, 46, 48, 50, 90, 94]. It makes the initial experience of smoking less aversive, making it easier for non-smokers to progress to regular use [26, 45, 90].\n\nMenthol is associated with the perception of reduced harm, especially during initiation. Some young people initially believed menthol cigarettes were \"less harmful\" because they were \"smoother\" [34, 32, 90]. One participant said, \"I thought that they were less harmful. Like when I first started smoking and just because you are inhaling it and it just feels like cool instead of like smoke that makes you cough\" [90].",
+   "title": "Menthol Use Leads to Early Smoking Initiation",
+   "text": "Studies show that young adults who use menthol cigarettes exhibit heavier smoking patterns and greater nicotine dependence during adolescence [30, 32, 36, 79, 88, 97].\nThe reduced harshness and improved appeal of menthol cigarettes are critical for facilitating smoking initiation, particularly among youth and new smokers [6, 7, 17, 26, 42, 46, 48, 50, 90, 94]. It makes the initial experience of smoking less aversive, making it easier for non-smokers to progress to regular use [26, 45, 90].\n\nMenthol is associated with the perception of reduced harm, especially during initiation. Some young people initially believed menthol cigarettes were \"less harmful\" because they were \"smoother\" [34, 32, 90]. One participant said, \"I thought that they were less harmful. Like when I first started smoking and just because you are inhaling it and it just feels like cool instead of like smoke that makes you cough\" [90].",
+   "new": [
+    "Harshness of smoking → Early Initiation of menthol cigarettes",
+    "Early Initiation of menthol cigarettes → Nicotine Dependence"
+   ],
+   "gone": [],
+   "loops": "R1 → R1, R2 → R2, R3 → R3, R4 → R4, R5 → R5, R6 → R6",
+   "notes": [
+    "\"Intiation\" changed to \"Initiation\". Typo carried over from Kumu (title).",
+    "Arrow Early Initiation of menthol cigarettes → Nicotine Dependence: Kumu showed Same, dotted; revised diagram shows No direct evidence, dotted."
+   ],
+   "changed": true
+  },
+  {
+   "n": 7,
+   "orig_title": "",
+   "orig_text": "",
+   "title": "The full diagram",
+   "text": "",
+   "new": [
+    "Poor health outcomes → Support for flavor ban",
+    "Menthol use → Poor health outcomes",
+    "Early Initiation of menthol cigarettes → Support for flavor ban",
+    "Menthol use → Support for flavor ban"
+   ],
+   "gone": [],
+   "loops": "R1 → R1, R2 → R2, R3 → R3, R4 → R4, R5 → R5, R6 → R6",
+   "notes": [
+    "Title added: \"The full diagram\". Kumu slide had no text; it shows the whole diagram.",
+    "Arrow Menthol use → Support for flavor ban: Kumu showed Opposite, -4; revised diagram shows Opposite, -5."
+   ],
+   "changed": true
+  }
+ ],
+ "retailer-compliance": [
+  {
+   "n": 1,
+   "orig_title": "Retailer Compliance Lowers Menthol Use",
+   "orig_text": "When local flavor bans are implemented, including those on menthol cigarettes, retail availability of these products significantly decreases [104, 105, 112, 46, 117, 141, 87]. For instance, in California, menthol cigarette availability in jurisdictions with ordinances was 40.6% compared to 95.0% in matched areas without such policies, demonstrating a notable reduction [104]. Similarly, following policy implementation in Boston, flavored product availability in youth-accessible retailers dropped from 100% at baseline to just 14.4% [117]. In four Minnesota cities, includng Minneapolis and St. Paul, high compliance rates (ranging from 84% to 100%) led to a significant reduction in the availability of menthol tobacco in retail stores [112, 105]. San Francisco's comprehensive ban also showed strong results, with compliance reaching an average of 80% after an initial period of education and enforcement [87].",
+   "title": "Retailer Compliance Lowers Menthol Use",
+   "text": "When local flavor bans are implemented, including those on menthol cigarettes, retail availability of these products significantly decreases [104, 105, 112, 46, 117, 141, 87]. For instance, in California, menthol cigarette availability in jurisdictions with ordinances was 40.6% compared to 95.0% in matched areas without such policies, demonstrating a notable reduction [104]. Similarly, following policy implementation in Boston, flavored product availability in youth-accessible retailers dropped from 100% at baseline to just 14.4% [117]. In four Minnesota cities, including Minneapolis and St. Paul, high compliance rates (ranging from 84% to 100%) led to a significant reduction in the availability of menthol tobacco in retail stores [112, 105]. San Francisco's comprehensive ban also showed strong results, with compliance reaching an average of 80% after an initial period of education and enforcement [87].",
+   "new": [
+    "Retailer Compliance → Availability of menthol cigarettes",
+    "Availability of menthol cigarettes → Menthol use"
+   ],
+   "gone": [],
+   "loops": "",
+   "notes": [
+    "\"includng\" changed to \"including\". Typo carried over from Kumu."
+   ],
+   "changed": true
+  },
+  {
+   "n": 2,
+   "orig_title": "Menthol Ban Support Drives Retailer Compliance",
+   "orig_text": "The relationship between public support for menthol bans and their compliance is nuanced [104], with research suggesting that decreasing menthol use under a ban is associated with increased ban support [104]. High levels of menthol ban support could trigger increased retailer compliance [2, 8, 9], which may lead to lower availability of menthol cigarettes and decreases in menthol use [104].\n\nThe relationship between decreasing menthol use and increased ban support is likely not immediate, but research suggests it can develop over time [4, 6]. For example, retailer support for flavor ordinances may develop gradually, similar to how acceptance and compliance improved after California's statewide smokefree bars law was enacted in 1998 [104, 4]. This suggests that as the policy becomes normalized and its effects are observed (including reduced use), support increases [4].\n\nPublic support for the menthol ban increases retailer compliance by motivating retailers to comply with the ordinance [104]. This forms a reinforcing loop whereby retailer compliance reinforces itself by increasing support for the policy over time (R1).",
+   "title": "Menthol Ban Support Drives Retailer Compliance",
+   "text": "The relationship between public support for menthol bans and their compliance is nuanced [104], with research suggesting that decreasing menthol use under a ban is associated with increased ban support [104]. High levels of menthol ban support could trigger increased retailer compliance [2, 7, 9], which may lead to lower availability of menthol cigarettes and decreases in menthol use [104].\n\nThe relationship between decreasing menthol use and increased ban support is likely not immediate, but research suggests it can develop over time [4, 6]. For example, retailer support for flavor ordinances may develop gradually, similar to how acceptance and compliance improved after California's statewide smokefree bars law was enacted in 1998 [104, 4]. This suggests that as the policy becomes normalized and its effects are observed (including reduced use), support increases [4].\n\nPublic support for the menthol ban increases retailer compliance by motivating retailers to comply with the ordinance [104]. This forms a reinforcing loop whereby retailer compliance reinforces itself by increasing support for the policy over time (R8).",
+   "new": [
+    "Support for flavor ban → Retailer Compliance",
+    "Menthol use → Support for flavor ban"
+   ],
+   "gone": [],
+   "loops": "R1 → R8",
+   "notes": [
+    "\"[2, 8, 9]\" changed to \"[2, 7, 9]\". Study 8 (Booras preprint) was removed as a duplicate; cite the published study (7).",
+    "\"(R1)\" changed to \"(R8)\". Loops are now numbered across all four diagrams.",
+    "Arrow Menthol use → Support for flavor ban: Kumu showed Opposite, -4; revised diagram shows Opposite, -5."
+   ],
+   "changed": true
+  },
+  {
+   "n": 3,
+   "orig_title": "Menthol User Frustration Balances Retailer Compliance",
+   "orig_text": "High retailer compliance with menthol cigarette bans can inadvertently increase consumer frustration, which, in turn, may pose challenges to sustained retailer compliance [104, 7, 34]. A potential consequence of this reduced availability is increased frustration among menthol cigarette users. Many menthol smokers express \"anger or dismay\" [69, 90] and report that they \"hate it\" because it makes menthol cigarettes \"harder to get\" and often \"costs more money\" [7]. Over 40% of menthol smokers in one study reported \"emotional reactions,\" such as being \"angry and/or missing their old brands.\" [69] This frustration stems from the inconvenience of having to travel to find menthol cigarettes [7, 34, 32] or the perception of higher costs at the limited number of stores where they might still be available [7, 34, 32, 69]. Some participants felt the ban was an \"overreach of government policy\" [7] or \"unfair\" [34, 32, 90]. In response, users may attempt to circumvent the ban. This includes traveling to neighboring states or jurisdictions without bans [7, 90], asking friends to purchase for them [34], stocking up on products [34], or seeking \"bootleg\" or illicit sources [34, 32]. Some even mentioned attempting to \"manipulate substances to make a menthol cigarette\" by adding menthol products to non-menthol cigarettes [7, 32].\n\nOverall, while retailer compliance can initially be high, the persistent demand and frustration among menthol users can create an environment where retailers are incentivized to be noncompliant, forming a balancing loop (B1).",
+   "title": "Menthol User Frustration Balances Retailer Compliance",
+   "text": "High retailer compliance with menthol cigarette bans can inadvertently increase consumer frustration, which, in turn, may pose challenges to sustained retailer compliance [104, 7, 34]. A potential consequence of this reduced availability is increased frustration among menthol cigarette users. Many menthol smokers express \"anger or dismay\" [69, 90] and report that they \"hate it\" because it makes menthol cigarettes \"harder to get\" and often \"costs more money\" [7]. Over 40% of menthol smokers in one study reported \"emotional reactions,\" such as being \"angry and/or missing their old brands.\" [69] This frustration stems from the inconvenience of having to travel to find menthol cigarettes [7, 34, 32] or the perception of higher costs at the limited number of stores where they might still be available [7, 34, 32, 69]. Some participants felt the ban was an \"overreach of government policy\" [7] or \"unfair\" [34, 32, 90]. In response, users may attempt to circumvent the ban. This includes traveling to neighboring states or jurisdictions without bans [7, 90], asking friends to purchase for them [34], stocking up on products [34], or seeking \"bootleg\" or illicit sources [34, 32]. Some even mentioned attempting to \"manipulate substances to make a menthol cigarette\" by adding menthol products to non-menthol cigarettes [7, 32].\n\nOverall, while retailer compliance can initially be high, the persistent demand and frustration among menthol users can create an environment where retailers are incentivized to be noncompliant, forming a balancing loop (B4).",
+   "new": [
+    "Menthol cigarette user frustration about limited access to menthol → Support for flavor ban",
+    "Availability of menthol cigarettes → Menthol cigarette user frustration about limited access to menthol"
+   ],
+   "gone": [],
+   "loops": "R1 → R8, B1 → B4",
+   "notes": [
+    "\"(B1)\" changed to \"(B4)\". Loops are now numbered across all four diagrams."
+   ],
+   "changed": true
+  },
+  {
+   "n": 4,
+   "orig_title": "Retailer Compliance Lowers the Availability of Flavor-Ambiguous Products",
+   "orig_text": "When retailers comply with flavor bans, there is a significant decrease in the availability of explicitly named flavored tobacco products [104, 112, 139, 141, 46, 105, 117, 87]. For example, in California, menthol cigarettes, cigarillos/cigar wraps with explicit flavor descriptors, and vaping products with explicit flavor descriptors were significantly less available in ordinance jurisdictions [104, 46].\n\nHowever, one of the primary barriers to retailer compliance is uncertainty about which products are flavored or in violation of the ordinance [104, 117, 58, 141]. This includes products with ambiguous flavor descriptors or \"concept\" flavor names (e.g., \"Jazz,\" \"Blue,\" \"Tropical Twist,\" \"TaTa,\" \"Purple\") that imply flavor without explicitly stating it [105, 112, 117]. Retailers may not recognize these products as flavored, even though chemical analysis often reveals high concentrations of flavor chemicals in them [104, 12, 13, 26, 42, 48, 50, 117, 126, 73, 133, 135, 138].",
+   "title": "Retailer Compliance Lowers the Availability of Flavor-Ambiguous Products",
+   "text": "When retailers comply with flavor bans, there is a significant decrease in the availability of explicitly named flavored tobacco products [104, 112, 139, 141, 46, 105, 117, 87]. For example, in California, menthol cigarettes, cigarillos/cigar wraps with explicit flavor descriptors, and vaping products with explicit flavor descriptors were significantly less available in ordinance jurisdictions [104, 46].\n\nHowever, one of the primary barriers to retailer compliance is uncertainty about which products are flavored or in violation of the ordinance [104, 117, 58, 141]. This includes products with ambiguous flavor descriptors or \"concept\" flavor names (e.g., \"Jazz,\" \"Blue,\" \"Tropical Twist,\" \"TaTa,\" \"Purple\") that imply flavor without explicitly stating it [105, 112, 117]. Retailers may not recognize these products as flavored, even though chemical analysis often reveals high concentrations of flavor chemicals in them [104, 12, 13, 26, 42, 48, 50, 117, 126, 73, 133, 135, 138].",
+   "new": [
+    "Availability of flavor- ambiguous menthol cigarettes → Retailer Compliance",
+    "Availability of flavor- ambiguous menthol cigarettes → Menthol use"
+   ],
+   "gone": [],
+   "loops": "R1 → R8, B1 → B4",
+   "notes": [],
+   "changed": false
+  },
+  {
+   "n": 5,
+   "orig_title": "Policy Enforcement Drives Retailer Compliance",
+   "orig_text": "High public policy support may be a determinate of effectively enforced menthol bans [59, 98]. Policy enforcement facilitates retailer compliance with tobacco sales restrictions, leading to a reduction in the availability and advertising of restricted products [104, 112, 46, 117, 141, 87]. Effective enforcement involves a combination of clear policy definitions, retailer education, and consistent monitoring with penalties for violations [104, 106, 112, 117, 58, 141, 87]. When policy enforcement is high, retailer compliance increases, leading to reduced menthol use [104, 26, 112, 46, 117, 141, 82].",
+   "title": "Policy Enforcement Drives Retailer Compliance",
+   "text": "High public policy support may be a determinate of effectively enforced menthol bans [59, 98]. Policy enforcement facilitates retailer compliance with tobacco sales restrictions, leading to a reduction in the availability and advertising of restricted products [104, 112, 46, 117, 141, 87]. Effective enforcement involves a combination of clear policy definitions, retailer education, and consistent monitoring with penalties for violations [104, 106, 112, 117, 58, 141, 87]. When policy enforcement is high, retailer compliance increases, leading to reduced menthol use [104, 26, 112, 46, 117, 141, 82].",
+   "new": [
+    "Policy enforcement → Retailer Compliance",
+    "Support for flavor ban → Policy enforcement"
+   ],
+   "gone": [],
+   "loops": "R1 → R8, B1 → B4, R2 → R9",
+   "notes": [],
+   "changed": false
+  },
+  {
+   "n": 6,
+   "orig_title": "",
+   "orig_text": "Clear Guidance and Education\nWhen policies clearly define what constitutes a \"characterizing flavor\" and provide guidance lists, it aids both retailers and enforcement officers in compliance [104, 117, 58, 141]. For example, in Boston, educational visits and a flavored tobacco product guidance list were cited by retailers as the most helpful resources for compliance [117].\n\nProactive and consistent retailer education is essential for high compliance rates [105, 106, 112, 46, 141, 87]. In New York City, city agencies announced the new policy to licensed tobacco retailers via mail. Subsequent educational efforts reinforced the policy, especially when financial penalties increased [106]. The San Francisco Department of Public Health implemented a comprehensive outreach program that included mailing fact sheet posters, conducting listening sessions, and visiting retailers to educate them about the law. This period of retailer education, occurred before policy enforcement began [104, 46, 87].\n\nEnforcement\nOngoing, systematic monitoring and enforcement, such as routine inspections and compliance checks, are necessary for sustained compliance [106, 112, 87]. New York City's Department of Consumer Affairs conducted unannounced tobacco retailer inspections across the city to enforce various tobacco-related policies, including the flavor policy, leading to a low violation rate of 4.1% between November 2010 and February 2015 [106].\n\nIn San Francisco, compliance inspections began in December 2018, initially showing 17% compliance. After a grace period and with routine enforcement starting in April 2019, compliance increased to an average of 80% between January and December 2019. This success was attributed to a combination of merchant education and systematic enforcement [87, 135].\n\nAdditionally, substantial penalties for violating the policy incentivize compliance [106]. In New York City, violations resulted in license suspension and/or revocation in 36 cases between 2010 and 2015 [106]. Other cities, like Boston and Providence, implemented monetary fines that increased with cumulative violations and included the possibility of license suspension [117, 133].",
+   "title": "",
+   "text": "Clear Guidance and Education\nWhen policies clearly define what constitutes a \"characterizing flavor\" and provide guidance lists, it aids both retailers and enforcement officers in compliance [104, 117, 58, 141]. For example, in Boston, educational visits and a flavored tobacco product guidance list were cited by retailers as the most helpful resources for compliance [117].\n\nProactive and consistent retailer education is essential for high compliance rates [105, 106, 112, 46, 141, 87]. In New York City, city agencies announced the new policy to licensed tobacco retailers via mail. Subsequent educational efforts reinforced the policy, especially when financial penalties increased [106]. The San Francisco Department of Public Health implemented a comprehensive outreach program that included mailing fact sheet posters, conducting listening sessions, and visiting retailers to educate them about the law. This period of retailer education, occurred before policy enforcement began [104, 46, 87].\n\nEnforcement\nOngoing, systematic monitoring and enforcement, such as routine inspections and compliance checks, are necessary for sustained compliance [106, 112, 87]. New York City's Department of Consumer Affairs conducted unannounced tobacco retailer inspections across the city to enforce various tobacco-related policies, including the flavor policy, leading to a low violation rate of 4.1% between November 2010 and February 2015 [106].\n\nIn San Francisco, compliance inspections began in December 2018, initially showing 17% compliance. After a grace period and with routine enforcement starting in April 2019, compliance increased to an average of 80% between January and December 2019. This success was attributed to a combination of merchant education and systematic enforcement [87, 135].\n\nAdditionally, substantial penalties for violating the policy incentivize compliance [106]. In New York City, violations resulted in license suspension and/or revocation in 36 cases between 2010 and 2015 [106]. Other cities, like Boston and Providence, implemented monetary fines that increased with cumulative violations and included the possibility of license suspension [117, 133].",
+   "new": [],
+   "gone": [],
+   "loops": "",
+   "notes": [],
+   "changed": false
+  },
+  {
+   "n": 7,
+   "orig_title": "Lost Tobacco Taxes Can Weaken Control Efforts",
+   "orig_text": "Tobacco taxes fund both efforts to increase public policy support of menthol bans and enforcement of retailer compliance and, subsequently, reduce the availability and use of menthol and alternative tobacco products. This happens through a multi-step process that strengthens tobacco control efforts and limits the tobacco industry's ability to promote its products [4, 112, 46, 117, 133, 135].\n\nWhen governments impose higher taxes on tobacco products, such as California's Proposition 56 which increased the state tobacco excise tax by $2 per cigarette pack, it generates significant revenue [135]. This revenue can then be allocated to strengthen tobacco control programs. Increased funding allows these programs to implement and enforce more robust policies aimed at reducing tobacco use [112, 117, 133, 135]. For instance, a policy in Providence, Rhode Island, was able to support rigorous enforcement through a grant from the Centers for Disease Control and Prevention [133]. Similarly, increased excise taxes on electronic cigarettes and liquids with nicotine in California provided important tobacco control measures [135].\n\nAdditionally, well-funded tobacco control programs can develop and implement comprehensive strategies to enhance retailer compliance. This includes extensive retailer education, clear guidance on prohibited products, and consistent enforcement [112, 117, 133, 87].",
+   "title": "Lost Tobacco Taxes Can Weaken Control Efforts",
+   "text": "Tobacco taxes fund both efforts to increase public policy support of menthol bans and enforcement of retailer compliance and, subsequently, reduce the availability and use of menthol and alternative tobacco products. This happens through a multi-step process that strengthens tobacco control efforts and limits the tobacco industry's ability to promote its products [4, 112, 46, 117, 133, 135].\n\nWhen governments impose higher taxes on tobacco products, such as California's Proposition 56 which increased the state tobacco excise tax by $2 per cigarette pack, it generates significant revenue [135]. This revenue can then be allocated to strengthen tobacco control programs. Increased funding allows these programs to implement and enforce more robust policies aimed at reducing tobacco use [112, 117, 133, 135]. For instance, a policy in Providence, Rhode Island, was able to support rigorous enforcement through a grant from the Centers for Disease Control and Prevention [133]. Similarly, increased excise taxes on electronic cigarettes and liquids with nicotine in California provided important tobacco control measures [135].\n\nAdditionally, well-funded tobacco control programs can develop and implement comprehensive strategies to enhance retailer compliance. This includes extensive retailer education, clear guidance on prohibited products, and consistent enforcement [112, 117, 133, 87].",
+   "new": [
+    "Tobacco Taxes → Strength/funding of tobacco control programs",
+    "Strength/funding of tobacco control programs → Policy enforcement",
+    "Strength/funding of tobacco control programs → Support for flavor ban",
+    "Menthol use → Tobacco Taxes"
+   ],
+   "gone": [],
+   "loops": "R1 → R8, B1 → B4, R2 → R9, B2 → B5",
+   "notes": [],
+   "changed": false
+  }
+ ],
+ "industry-tactics": [
+  {
+   "n": 1,
+   "orig_title": "Motivating Factors for Industry Interference",
+   "orig_text": "A decrease in menthol use as a result of a menthol ban decreases tobacco industry profit, both directly and by way of reduced total tobacco product sales.",
+   "title": "Motivating Factors for Industry Interference",
+   "text": "A decrease in menthol use as a result of a menthol ban decreases tobacco industry profit, both directly and by way of reduced total tobacco product sales.",
+   "new": [
+    "Menthol use → Tobacco industry profit",
+    "Menthol use → Total Tobacco Product Sales",
+    "Total Tobacco Product Sales → Tobacco industry profit"
+   ],
+   "gone": [],
+   "loops": "",
+   "notes": [
+    "Arrow Menthol use → Total Tobacco Product Sales: Kumu showed Same, dotted; revised diagram shows No direct evidence, dotted."
+   ],
+   "changed": false
+  },
+  {
+   "n": 2,
+   "orig_title": "Impact of Menthol Use on Ban Support",
+   "orig_text": "Support for a menthol ban is typically lower among people who smoke menthol tobacco products. For this reason, lowering menthol use is associated with higher support for ban, which subsequently influences policy enforcement.",
+   "title": "Impact of Menthol Use on Ban Support",
+   "text": "Support for a menthol ban is typically lower among people who smoke menthol tobacco products. For this reason, lowering menthol use is associated with higher support for ban, which subsequently influences policy enforcement.",
+   "new": [
+    "Menthol use → Support for flavor ban",
+    "Support for flavor ban → Policy enforcement"
+   ],
+   "gone": [],
+   "loops": "",
+   "notes": [
+    "Arrow Menthol use → Support for flavor ban: Kumu showed Opposite, -4; revised diagram shows Opposite, -5."
+   ],
+   "changed": false
+  },
+  {
+   "n": 3,
+   "orig_title": "Impact of Menthol Use on Ban Support",
+   "orig_text": "Reduced tobacco industry profits may motivate industry interference. Studies consistently found that flavor bans that include menthol are associated with reduced total tobacco product sales. In one study, a comprehensive flavored tobacco ban significantly reduced overall tobacco sales in the enforcement period compared to pre-policy levels [40]. Another study found a 25% decrease in total tobacco sales after a flavored tobacco sales restriction law [51]. Additionally, experimental conditions with a menthol flavor ban showed significantly lower cigarette purchasing rates compared to conditions without bans [42].\n\nAlthough evidence was slightly conflicted (two studies demonstrated no association between bans and total profit), our polarity consensus score showed a negative (-5.5) polarity. This score indicates that most evidence favors that menthol bans decrease total tobacco industry profit.",
+   "title": "Impact of Menthol Use on Ban Support",
+   "text": "Reduced tobacco industry profits may motivate industry interference. Studies consistently found that flavor bans that include menthol are associated with reduced total tobacco product sales. In one study, a comprehensive flavored tobacco ban significantly reduced overall tobacco sales in the enforcement period compared to pre-policy levels [40]. Another study found a 25% decrease in total tobacco sales after a flavored tobacco sales restriction law [51]. Additionally, experimental conditions with a menthol flavor ban showed significantly lower cigarette purchasing rates compared to conditions without bans [42].\n\nAlthough evidence was slightly conflicted (two studies demonstrated no association between bans and total profit), our polarity consensus score showed a negative (-5.5) polarity. This score indicates that most evidence favors that menthol bans decrease total tobacco industry profit.",
+   "new": [
+    "Tobacco industry profit → Tobacco industry interference"
+   ],
+   "gone": [],
+   "loops": "",
+   "notes": [],
+   "changed": false
+  },
+  {
+   "n": 4,
+   "orig_title": "Industry Attempts to Reduce Support for Ban",
+   "orig_text": "Studies found that the tobacco industry uses several tactics, such as litigation, lobbying against flavored tobacco product bans, and developing alternative tobacco products, to counter the intended impacts of a menthol ban on reduced menthol cigarette use.\n\nFor example, when a menthol ban was proposed in Brazil, the tobacco industry argued that the ban would have negative economic consequences (e.g., job losses for farmers), alleged that the ban would increase illicit trade, used front groups, such as the Brazilian Association of Tobacco Growers (AFUBRA), to voice opposition and organize demonstrations, and carried out a massive response to the public consultation on the proposed ban [70].",
+   "title": "Industry Attempts to Reduce Support for Ban",
+   "text": "Studies found that the tobacco industry uses several tactics, such as litigation, lobbying against flavored tobacco product bans, and developing alternative tobacco products, to counter the intended impacts of a menthol ban on reduced menthol cigarette use.\n\nFor example, when a menthol ban was proposed in Brazil, the tobacco industry argued that the ban would have negative economic consequences (e.g., job losses for farmers), alleged that the ban would increase illicit trade, used front groups, such as the Brazilian Association of Tobacco Growers (AFUBRA), to voice opposition and organize demonstrations, and carried out a massive response to the public consultation on the proposed ban [70].",
+   "new": [
+    "Tobacco industry interference → Support for flavor ban",
+    "Tobacco industry interference → Policy enforcement",
+    "Tobacco industry interference → Development and Marketing of alternative tobacco products",
+    "Policy enforcement → Development and Marketing of alternative tobacco products"
+   ],
+   "gone": [],
+   "loops": "",
+   "notes": [
+    "Arrow Policy enforcement → Development and Marketing of alternative tobacco products: Kumu showed Same, 17; revised diagram shows Same, 14.5."
+   ],
+   "changed": false
+  },
+  {
+   "n": 5,
+   "orig_title": "Countering Industry Arguments",
+   "orig_text": "The tobacco industry has argued that prohibiting the sale of menthol cigarettes will increase illicit trade. However, our review of the evidence challenges this claim. Evidence from large longitudinal and pre-post studies on real-world market behaviors found no significant increase in illicit markets following menthol bans in Canada and the Netherlands [25, 60, 85]. In addition, a policy analysis[79] suggested that a national (as opposed to local) menthol ban in the US could reduce illicit trade by eliminating interstate supply chains that currently sustain cross-border purchasing in localities with menthol bans (PCS +3.5) [2, 8, 25, 34, 40, 51, 75, 136]. Our causal loop diagram demonstrates that those with higher nicotine dependence have the greatest intentions to seek illicit menthol cigarettes post-ban (PCS +4) [95, 94]. A menthol ban may therefore reduce nicotine dependence among individuals who smoke (PCS -3) [6, 8, 36, 55] and in turn lower illicit purchasing intentions.\n\nThe tobacco industry also argues that a menthol ban is \"government overreach\" that infringes on \"adult choice\" [Ollie Ganz, 2025]. However, our diagram suggests that it is menthol cigarettes and their manufacturers that restrict individual autonomy. Menthol added to cigarettes increases nicotine dependence, lowering the odds that quit intentions or attempts lead to successful cessation [63]. A menthol ban would remove a product engineered to maximize nicotine dependence from the market and allow individuals more freedom to live a healthy life.",
+   "title": "Countering Industry Arguments",
+   "text": "The tobacco industry has argued that prohibiting the sale of menthol cigarettes will increase illicit trade. However, our review of the evidence challenges this claim. Evidence from large longitudinal and pre-post studies on real-world market behaviors found no significant increase in illicit markets following menthol bans in Canada and the Netherlands [25, 60, 85]. In addition, a policy analysis [79] suggested that a national (as opposed to local) menthol ban in the US could reduce illicit trade by eliminating interstate supply chains that currently sustain cross-border purchasing in localities with menthol bans (PCS +3.5) [2, 7, 25, 34, 40, 51, 75, 136]. Our causal loop diagram demonstrates that those with higher nicotine dependence have the greatest intentions to seek illicit menthol cigarettes post-ban (PCS +4) [95, 94]. A menthol ban may therefore reduce nicotine dependence among individuals who smoke (PCS -4) [6, 7, 36, 55] and in turn lower illicit purchasing intentions.\n\nThe tobacco industry also argues that a menthol ban is \"government overreach\" that infringes on \"adult choice\" [Ollie Ganz, 2025]. However, our diagram suggests that it is menthol cigarettes and their manufacturers that restrict individual autonomy. Menthol added to cigarettes increases nicotine dependence, lowering the odds that quit intentions or attempts lead to successful cessation [63]. A menthol ban would remove a product engineered to maximize nicotine dependence from the market and allow individuals more freedom to live a healthy life.",
+   "new": [],
+   "gone": [],
+   "loops": "",
+   "notes": [
+    "\"[2, 8, 25, 34, 40, 51, 75, 136]\" changed to \"[2, 7, 25, 34, 40, 51, 75, 136]\". Study 8 (Booras preprint) was removed as a duplicate; cite the published study (7).",
+    "\"(PCS -3) [6, 8, 36, 55]\" changed to \"(PCS -4) [6, 7, 36, 55]\". Revised score for ban to nicotine dependence is -4; study 8 replaced by 7.",
+    "\"policy analysis[79]\" changed to \"policy analysis [79]\". Missing space before the citation."
+   ],
+   "changed": true
+  },
+  {
+   "n": 6,
+   "orig_title": "Development of Tobacco Alternatives Increases Menthol Use",
+   "orig_text": "The development and marketing of alternative tobacco products are associated with the increased availability of menthol accessories (e.g., crush balls, flavor drops) and subsequent increases in menthol use despite the menthol ban.\n\nIn Denmark, various flavor accessories (e.g., menthol filter sprays, drops, capsules, flavor stones, RYO cigarette tubes with menthol flavor) were introduced post-ban [12, 44, 45]. Across the EU and UK, flavor accessories like menthol-flavored infusion cards, filter tips, and capsule cigarillos were introduced [17, 44, 45, 60, 68]. Many of these flavor accessories or \"non-menthol\" alternatives are not covered by existing tobacco control laws because they do not contain nicotine or tobacco, or they exploit ambiguities in the definition of \"characterizing flavor\" [12, 85, 97, 17, 44, 45, 60, 73]\n\nThese ban-compliant menthol accessories sustain menthol use post-ban. By counteracting the ban, the availability of menthol accessories creates a balancing loop (B1).",
+   "title": "Development of Tobacco Alternatives Increases Menthol Use",
+   "text": "The development and marketing of alternative tobacco products are associated with the increased availability of menthol accessories (e.g., crush balls, flavor drops) and subsequent increases in menthol use despite the menthol ban.\n\nIn Denmark, various flavor accessories (e.g., menthol filter sprays, drops, capsules, flavor stones, RYO cigarette tubes with menthol flavor) were introduced post-ban [12, 44, 45]. Across the EU and UK, flavor accessories like menthol-flavored infusion cards, filter tips, and capsule cigarillos were introduced [17, 44, 45, 60, 68]. Many of these flavor accessories or \"non-menthol\" alternatives are not covered by existing tobacco control laws because they do not contain nicotine or tobacco, or they exploit ambiguities in the definition of \"characterizing flavor\" [12, 85, 97, 17, 44, 45, 60, 73]\n\nThese ban-compliant menthol accessories sustain menthol use post-ban. By counteracting the ban, the availability of menthol accessories creates a balancing loop (B1).",
+   "new": [
+    "Development and Marketing of alternative tobacco products → Menthol accessories",
+    "Menthol accessories → Menthol use"
+   ],
+   "gone": [],
+   "loops": "B1 → B1",
+   "notes": [],
+   "changed": false
+  },
+  {
+   "n": 7,
+   "orig_title": "Development of Tobacco Alternatives Increases Menthol Use",
+   "orig_text": "Another alternative product the industry introduces is synthetic cooling agents like WS-3, which activate the same cold/menthol receptors (TRPM8) in sensory neurons, creating a cooling effect similar to menthol but often without its characteristic \"minty\" odor [48, 50, 73]. The tobacco industry's own flavor associations classify synthetic cooling agents as flavor chemicals [49].",
+   "title": "Development of Tobacco Alternatives Increases Menthol Use",
+   "text": "Another alternative product the industry introduces is synthetic cooling agents like WS-3, which activate the same cold/menthol receptors (TRPM8) in sensory neurons, creating a cooling effect similar to menthol but often without its characteristic \"minty\" odor [48, 50, 73]. The tobacco industry's own flavor associations classify synthetic cooling agents as flavor chemicals [49].",
+   "new": [
+    "Development and Marketing of alternative tobacco products → Menthol replaced by synthetic cooling agents",
+    "Menthol replaced by synthetic cooling agents → Menthol use"
+   ],
+   "gone": [],
+   "loops": "B1 → B1, B2 → B2",
+   "notes": [],
+   "changed": false
+  },
+  {
+   "n": 8,
+   "orig_title": "Development of Tobacco Alternatives Increases Menthol Use",
+   "orig_text": "Increased development and marketing of alternative tobacco products may lead to increased availability of \"non-menthol\" menthol cigarettes (ambiguous flavored mentholated cigarettes). Given that these products are available post-ban implementation, they also balance the effect (B2) of a ban and retain menthol users post-ban.",
+   "title": "Development of Tobacco Alternatives Increases Menthol Use",
+   "text": "Increased development and marketing of alternative tobacco products may lead to increased availability of \"non-menthol\" menthol cigarettes (ambiguous flavored mentholated cigarettes). Given that these products are available post-ban implementation, they also balance the effect (B3) of a ban and retain menthol users post-ban.",
+   "new": [
+    "Development and Marketing of alternative tobacco products → Availability of flavor- ambiguous menthol cigarettes",
+    "Availability of flavor- ambiguous menthol cigarettes → Menthol use"
+   ],
+   "gone": [],
+   "loops": "B1 → B1, B2 → B2, B3 → B3",
+   "notes": [
+    "\"(B2)\" changed to \"(B3)\". The Kumu text said B2 but the loop drawn on that slide is B3."
+   ],
+   "changed": true
+  },
+  {
+   "n": 9,
+   "orig_title": "Use of Menthol-Like Labels and Packages to Circumvent Ban",
+   "orig_text": "To mitigate the impact of a menthol ban on tobacco industry sales and profits, the tobacco industry creates non-menthol menthol products to encourage smokers to transition from menthol tobacco products to non-mentholated tobacco products. By increasing the availability and marketing of products with labels and packages that look like menthol but are actually non-menthol products, the tobacco industry recaptures consumers in continuing tobacco use to increase sales and industry profit. Examples of labels and packages that look like menthol include:\n\n1. Use of Green Color to Imply Menthol [9, 13]\n2. Use of Blue and Silver Colors to Imply Menthol [9]\n3. Use of Descriptors and Imagery to Suggest Menthol, such as 'smooth', freshness, or 'blue' [9, 12, 13, 73, 80, 126]\n\nThese menthol-like packages aid in transitioning menthol smokers to non-menthol smoking, which reinforces the effect of the ban on reducing menthol use (R1) but ultimately reduces menthol users' ability to quit all tobacco.",
+   "title": "Use of Menthol-Like Labels and Packages to Circumvent Ban",
+   "text": "To mitigate the impact of a menthol ban on tobacco industry sales and profits, the tobacco industry creates non-menthol menthol products to encourage smokers to transition from menthol tobacco products to non-mentholated tobacco products. By increasing the availability and marketing of products with labels and packages that look like menthol but are actually non-menthol products, the tobacco industry recaptures consumers in continuing tobacco use to increase sales and industry profit. Examples of labels and packages that look like menthol include:\n\n1. Use of Green Color to Imply Menthol [9, 13]\n2. Use of Blue and Silver Colors to Imply Menthol [9]\n3. Use of Descriptors and Imagery to Suggest Menthol, such as 'smooth', freshness, or 'blue' [9, 12, 13, 73, 80, 126]\n\nThese menthol-like packages aid in transitioning menthol smokers to non-menthol smoking, which reinforces the effect of the ban on reducing menthol use (R7) but ultimately reduces menthol users' ability to quit all tobacco.",
+   "new": [
+    "Development and Marketing of alternative tobacco products → Labels and packages that look like menthol (e.g., color, language)",
+    "Labels and packages that look like menthol (e.g., color, language) → Menthol use",
+    "Labels and packages that look like menthol (e.g., color, language) → Non-menthol smoking (cigarette/LCC)",
+    "Non-menthol smoking (cigarette/LCC) → Menthol use"
+   ],
+   "gone": [],
+   "loops": "B1 → B1, B2 → B2, B3 → B3, R1 → R7",
+   "notes": [
+    "\"(R1)\" changed to \"(R7)\". Loops are now numbered across all four diagrams.",
+    "Text unchanged; the three paragraphs that start with \"1. \", \"2. \", \"3. \" are now displayed as a numbered list."
+   ],
+   "changed": true
+  }
+ ],
+ "ban-impacts": [
+  {
+   "n": 1,
+   "orig_title": "Ban Comprehensiveness Drives Retailer Compliance",
+   "orig_text": "High menthol ban comprehensiveness and reach encourage retailer compliance [104, 87, 112, 117, 141]. Increased retailer compliance decreases the availability of menthol cigarettes and subsequent menthol use [104, 46, 112, 117].\n\nStudies in various locations, including San Francisco, New York City, Providence, Boston, Lowell, Minneapolis, St. Paul, and Ontario, Canada, have shown that local flavored tobacco sales restrictions effectively reduce the retail presence and/or sales of flavored tobacco [104, 46, 133, 117, 112, 68]. California's local flavor ordinances, for example, were associated with a decrease in the retail availability of these products and reduced retail advertising [104, 46].\n\nComprehensive bans are associated with a decline in menthol tobacco use at the population level [104, 6, 33, 46, 47, 59, 66, 88, 92, 94]. Ontario's province-wide ban on menthol cigarettes was associated with a reduction in sales of both menthol and non-menthol cigarettes [104, 26]. New York, Lowell, and San Francisco observed reductions in both flavored and non-flavored tobacco use after their local flavor sales restrictions [104]. Massachusetts' menthol ban was associated with a significant decline in overall cigarette sales [2]. In England, the prevalence of menthol or capsule cigarette smoking among youth decreased substantially from 12.1% to 3.0% after the ban [36]. In a Massachusetts study, 71% of participants reported purchasing and smoking fewer menthol cigarettes, and smoked an average of 8 fewer cigarettes per day at 6 months post-ban [7].",
+   "title": "Ban Comprehensiveness Drives Retailer Compliance",
+   "text": "High menthol ban comprehensiveness and reach encourage retailer compliance [104, 87, 112, 117, 141]. Increased retailer compliance decreases the availability of menthol cigarettes and subsequent menthol use [104, 46, 112, 117].\n\nStudies in various locations, including San Francisco, New York City, Providence, Boston, Lowell, Minneapolis, St. Paul, and Ontario, Canada, have shown that local flavored tobacco sales restrictions effectively reduce the retail presence and/or sales of flavored tobacco [104, 46, 133, 117, 112, 68]. California's local flavor ordinances, for example, were associated with a decrease in the retail availability of these products and reduced retail advertising [104, 46].\n\nComprehensive bans are associated with a decline in menthol tobacco use at the population level [104, 6, 33, 46, 47, 59, 66, 88, 92, 94]. Ontario's province-wide ban on menthol cigarettes was associated with a reduction in sales of both menthol and non-menthol cigarettes [104, 26]. New York, Lowell, and San Francisco observed reductions in both flavored and non-flavored tobacco use after their local flavor sales restrictions [104]. Massachusetts' menthol ban was associated with a significant decline in overall cigarette sales [2]. In England, the prevalence of menthol or capsule cigarette smoking among youth decreased substantially from 12.1% to 3.0% after the ban [36]. In a Massachusetts study, 71% of participants reported purchasing and smoking fewer menthol cigarettes, and smoked an average of 8 fewer cigarettes per day at 6 months post-ban [7].",
+   "new": [
+    "Comprehensiveness and reach of the menthol ban → Retailer Compliance",
+    "Retailer Compliance → Availability of menthol cigarettes",
+    "Availability of menthol cigarettes → Menthol use"
+   ],
+   "gone": [],
+   "loops": "",
+   "notes": [
+    "Arrow Comprehensiveness and reach of the menthol ban → Retailer Compliance: Kumu showed Same, 3; revised diagram shows Same, 1."
+   ],
+   "changed": false
+  },
+  {
+   "n": 2,
+   "orig_title": "",
+   "orig_text": "Lowered menthol use may increase ban support since menthol smokers tend to oppose menthol cigarette bans [59, 74, 94, 98].",
+   "title": "",
+   "text": "Lowered menthol use may increase ban support since menthol smokers tend to oppose menthol cigarette bans [59, 74, 94, 98].",
+   "new": [
+    "Menthol use → Support for flavor ban"
+   ],
+   "gone": [],
+   "loops": "",
+   "notes": [
+    "Arrow Menthol use → Support for flavor ban: Kumu showed Opposite, -4; revised diagram shows Opposite, -5."
+   ],
+   "changed": false
+  },
+  {
+   "n": 3,
+   "orig_title": "Menthol Ban Comprehensiveness is Self-Reinforcing",
+   "orig_text": "Study findings suggest a positive feedback loop (R1) where the more comprehensive a ban on menthol is, the more effective it becomes, leading to increased public support, which in turn enables further strengthening of the policy [104, 7, 30, 59, 74, 82, 88].",
+   "title": "Menthol Ban Comprehensiveness is Self-Reinforcing",
+   "text": "Study findings suggest a positive feedback loop (R10) where the more comprehensive a ban on menthol is, the more effective it becomes, leading to increased public support, which in turn enables further strengthening of the policy [104, 7, 30, 59, 74, 82, 88].",
+   "new": [
+    "Support for flavor ban → Comprehensiveness and reach of the menthol ban"
+   ],
+   "gone": [],
+   "loops": "R1 → R10",
+   "notes": [
+    "\"(R1)\" changed to \"(R10)\". Loops are now numbered across all four diagrams."
+   ],
+   "changed": true
+  },
+  {
+   "n": 4,
+   "orig_title": "Support for Ban may Increase Over Time",
+   "orig_text": "Reduced menthol use decreases tobacco taxes, which in turn leads to less tobacco control program funding,\n\nThe tobacco industry frequently argues that menthol bans will lead to generating less \"tax revenue and Master Settlement Agreement payments\" due to an increase in illicit trade [79, 85, 25, 60]. While public health benefits are seen as outweighing this [6, 7, 26, 32, 47, 54, 55, 65, 66, 74, 92, 94, 95], the concern exists [79].\n\nHowever, our polarity consensus score suggested no consistent evidence that menthol bans are associated with increases in illicit purchasing of banned products (see online supplemental text S6).",
+   "title": "Support for Ban may Increase Over Time",
+   "text": "Reduced menthol use decreases tobacco taxes, which in turn leads to less tobacco control program funding,\n\nThe tobacco industry frequently argues that menthol bans will lead to generating less \"tax revenue and Master Settlement Agreement payments\" due to an increase in illicit trade [79, 85, 25, 60]. While public health benefits are seen as outweighing this [6, 7, 26, 32, 47, 54, 55, 65, 66, 74, 92, 94, 95], the concern exists [79].\n\nHowever, our polarity consensus score suggested no consistent evidence that menthol bans are associated with increases in illicit purchasing of banned products (see S1 File, Section B).",
+   "new": [
+    "Strength/funding of tobacco control programs → Comprehensiveness and reach of the menthol ban",
+    "Menthol use → Tobacco Taxes",
+    "Tobacco Taxes → Strength/funding of tobacco control programs",
+    "Strength/funding of tobacco control programs → Support for flavor ban"
+   ],
+   "gone": [],
+   "loops": "R1 → R10, B1 → B6",
+   "notes": [
+    "\"(see online supplemental text S6)\" changed to \"(see S1 File, Section B)\". Supplement was renumbered."
+   ],
+   "changed": true
+  },
+  {
+   "n": 5,
+   "orig_title": "Retailer Licenses Density",
+   "orig_text": "High ban comprehensiveness is associated with an increase in retailers dropping licenses and reduced availability of menthol cigarettes.\n\nFollowing Massachusetts' statewide flavor ban, the number of new tobacco retail licenses issued decreased by 52.9% (from 1831 to 968) in the post-ban period (October 2020-August 2021) compared to the pre-ban period (October 2018-August 2019) [128]. The overall number of tobacco retail shops in Massachusetts experienced a slight decrease of 5.8% during the two-year license renewal period after the ban, suggesting the law contributed to reducing the total number of tobacco retail shops [128].",
+   "title": "Retailer Licenses Density",
+   "text": "High ban comprehensiveness is associated with an increase in retailers dropping licenses and reduced availability of menthol cigarettes.\n\nFollowing Massachusetts' statewide flavor ban, the number of new tobacco retail licenses issued decreased by 52.9% (from 1831 to 968) in the post-ban period (October 2020-August 2021) compared to the pre-ban period (October 2018-August 2019) [128]. The overall number of tobacco retail shops in Massachusetts experienced a slight decrease of 5.8% during the two-year license renewal period after the ban, suggesting the law contributed to reducing the total number of tobacco retail shops [128].",
+   "new": [
+    "Comprehensiveness and reach of the menthol ban → Retailers dropping tobacco licenses",
+    "Retailers dropping tobacco licenses → Availability of menthol cigarettes"
+   ],
+   "gone": [],
+   "loops": "R1 → R10, B1 → B6, R2 → R11",
+   "notes": [],
+   "changed": false
+  },
+  {
+   "n": 6,
+   "orig_title": "Health Improvements",
+   "orig_text": "Our polarity consensus score showed a negative (-8.5) polarity whereby Increased menthol ban comprehensiveness and reach reduces poor health outcomes by reducing menthol use.\n\nEvidence demonstrates that menthol bans are effective at adverting poor health outcomes. A simulation study projected that a menthol cigarette ban would result in approximately 3.96 million life years lost averted between 2021 and 2060 [47].\n\nSmokers acknowledge that a ban would be good for public health because it would reduce the overall number of smokers and associated health costs [7, 32, 47, 66]. Further, those who report that cigarettes containing additives are more harmful that additive-free cigarettes are more likely to support a ban on menthol cigarettes [59].\n\nHowever, as poor health outcomes decrease, people may become less motivated to support a menthol ban, which reduces ban comprehensiveness and reach. This forms a balancing loop (B2). As menthol bans reduce smoking-attributable poor health, the issue may become less visible to the public. Reduced attention may lead to a decline in support for the ban over time.",
+   "title": "Health Improvements",
+   "text": "Our polarity consensus score showed a negative (-8.5) polarity whereby Increased menthol ban comprehensiveness and reach reduces poor health outcomes by reducing menthol use.\n\nEvidence demonstrates that menthol bans are effective at averting poor health outcomes. A simulation study projected that a menthol cigarette ban would result in approximately 3.96 million life years lost averted between 2021 and 2060 [47].\n\nSmokers acknowledge that a ban would be good for public health because it would reduce the overall number of smokers and associated health costs [7, 32, 47, 66]. Further, those who report that cigarettes containing additives are more harmful that additive-free cigarettes are more likely to support a ban on menthol cigarettes [59].\n\nHowever, as poor health outcomes decrease, people may become less motivated to support a menthol ban, which reduces ban comprehensiveness and reach. This forms a balancing loop (B7). As menthol bans reduce smoking-attributable poor health, the issue may become less visible to the public. Reduced attention may lead to a decline in support for the ban over time.",
+   "new": [
+    "Poor health outcomes → Support for flavor ban",
+    "Menthol use → Poor health outcomes"
+   ],
+   "gone": [],
+   "loops": "R1 → R10, B1 → B6, R2 → R11, B2 → B7",
+   "notes": [
+    "\"(B2)\" changed to \"(B7)\". Loops are now numbered across all four diagrams.",
+    "\"adverting poor health outcomes\" changed to \"averting poor health outcomes\". Typo carried over from Kumu (\"adverting\" should be \"averting\"; the fix brief said \"advertising\", which does not fit the sentence)."
+   ],
+   "changed": true
+  },
+  {
+   "n": 7,
+   "orig_title": "Market Availability of Menthol Alternative Reduces Ban Support",
+   "orig_text": "Minneapolis saw a significant reduction in the availability of ambiguously named tobacco products after its policy implementation [105].",
+   "title": "Market Availability of Menthol Alternative Reduces Ban Support",
+   "text": "Minneapolis saw a significant reduction in the availability of ambiguously named tobacco products after its policy implementation [105].",
+   "new": [],
+   "gone": [
+    "Comprehensiveness and reach of the menthol ban → Availability of flavor-ambiguous menthol cigarettes",
+    "Retailers dropping tobacco licenses → Availability of flavor-ambiguous menthol cigarettes",
+    "Availability of flavor-ambiguous menthol cigarettes → Menthol use"
+   ],
+   "loops": "R1 → R10, B1 → B6, R2 → R11, B2 → B7, B3 → (not in revised Fig 5)",
+   "notes": [
+    "Arrows on the Kumu slide that are not in the revised diagram: Comprehensiveness and reach of the menthol ban → Availability of flavor-ambiguous menthol cigarettes; Retailers dropping tobacco licenses → Availability of flavor-ambiguous menthol cigarettes; Availability of flavor-ambiguous menthol cigarettes → Menthol use."
+   ],
+   "changed": false
+  },
+  {
+   "n": 8,
+   "orig_title": "Menthol Ban Strength and Comprehensiveness Increases Non-Menthol Product Smoking.",
+   "orig_text": "Menthol ban comprehensiveness and reach is associated with increased availability of non-menthol tobacco products, and subsequent increases in non-menthol smoking (e.g., non-menthol cigarettes and LCCs).\n\nIn response to strong and comprehensive menthol bans, the tobacco industry also employs tactics to encourage switching to non-menthol products. They have also encouraged switching to their same-brand non-menthol products [13, 45].\n\nIncreases in non-menthol smoking are associated with decreased menthol use, as people who smoke menthol products transition to non-menthol products under a menthol ban [6, 26, 54]. The availability and marketing of these non-menthol alternatives facilitate a transition of menthol smokers to non-menthol products, thereby decreasing their actual menthol use [126, 73, 13, 42, 88]. In Canada, after menthol bans, 59.1% of pre-ban menthol smokers switched to non-menthol cigarettes at follow-up [26]. In the Netherlands, approximately 70% of post-ban smokers who self-reported using a menthol brand were actually using a non-menthol replacement brand [60].\n\nEmpirical studies simulating a menthol ban have also found that a large majority of menthol smokers switched to non-menthol cigarettes rather than quitting entirely [6, 54, 53, 94, 95, 32]. In Massachusetts, some participants who continued to smoke post-ban either switched to smoking non-menthol cigarettes or continued smoking menthol cigarettes acquired from across the border [7, 4, 32].",
+   "title": "Menthol Ban Strength and Comprehensiveness Increases Non-Menthol Product Smoking.",
+   "text": "Menthol ban comprehensiveness and reach is associated with increased availability of non-menthol tobacco products, and subsequent increases in non-menthol smoking (e.g., non-menthol cigarettes and LCCs).\n\nIn response to strong and comprehensive menthol bans, the tobacco industry also employs tactics to encourage switching to non-menthol products. They have also encouraged switching to their same-brand non-menthol products [13, 45].\n\nIncreases in non-menthol smoking are associated with decreased menthol use, as people who smoke menthol products transition to non-menthol products under a menthol ban [6, 26, 54]. The availability and marketing of these non-menthol alternatives facilitate a transition of menthol smokers to non-menthol products, thereby decreasing their actual menthol use [126, 73, 13, 42, 88]. In Canada, after menthol bans, 59.1% of pre-ban menthol smokers switched to non-menthol cigarettes at follow-up [26]. In the Netherlands, approximately 70% of post-ban smokers who self-reported using a menthol brand were actually using a non-menthol replacement brand [60].\n\nEmpirical studies simulating a menthol ban have also found that a large majority of menthol smokers switched to non-menthol cigarettes rather than quitting entirely [6, 54, 53, 94, 95, 32]. In Massachusetts, some participants who continued to smoke post-ban either switched to smoking non-menthol cigarettes or continued smoking menthol cigarettes acquired from across the border [7, 4, 32].",
+   "new": [
+    "Comprehensiveness and reach of the menthol ban → Availability of non-menthol tobacco products",
+    "Availability of non-menthol tobacco products → Non-menthol smoking (cigarette/LCC)",
+    "Non-menthol smoking (cigarette/LCC) → Menthol use"
+   ],
+   "gone": [],
+   "loops": "R1 → R10, B1 → B6, R2 → R11, B2 → B7, B3 → (not in revised Fig 5), R3 → R12",
+   "notes": [],
+   "changed": false
+  },
+  {
+   "n": 9,
+   "orig_title": "Increased Quitting Success Among People who Smoke Menthol Cigarettes Increases Ban Support",
+   "orig_text": "Ban comprehensiveness and reach is associated with increases in perceived health risks of tobacco, and subsequent quit attempts. Increased quit attempts are associated with reduced menthol use, increased support for a ban, and increased ban comprehensiveness and reach.\n\nInitially, many menthol smokers may not fully understand why only menthol cigarettes, and not all cigarettes, are being banned [32, 34, 90]. Some participants in studies believed menthol cigarettes were just as harmful or even less harmful than non-menthol ones [32, 59, 74, 90]. However, as public health education campaigns accompany bans, or as individuals experience the ban's effects, their perceptions can shift [7, 34, 90]. For instance, some African American adult menthol smokers increasingly perceive menthol cigarettes as harmful due to their \"additives\" or \"strength,\" and also due to their awareness of local bans [7, 34, 82, 90]. This increased harm/risk perception of menthol cigarettes is significantly associated with a higher motivation to quit smoking among Black adults [82].",
+   "title": "A Ban May Lower the Perceived Risk of Unbanned Products",
+   "text": "Trials that switched people who smoke menthol cigarettes to non-menthol cigarettes found that participants rated the cigarettes they used as less risky (PCS -1) [54, 55], which suggests that a ban may lower the perceived health risks of unbanned tobacco products.\n\nLower perceived risk may in turn reinforce use of unbanned products such as non-menthol cigarettes [72], forming a reinforcing loop (R13) with menthol cigarette use.",
+   "new": [
+    "Comprehensiveness and reach of the menthol ban → Perceived health risks of unbanned tobacco products",
+    "Perceived health risks of unbanned tobacco products → Non-menthol smoking (cigarette/LCC)"
+   ],
+   "gone": [
+    "Perceived health risks of tobacco → Intentions to Quit",
+    "Intentions to Quit → Quit Attempts",
+    "Quit Attempts → Menthol cigarette users quitting altogether",
+    "Menthol cigarette users quitting altogether → Menthol use"
+   ],
+   "loops": "R1 → R10, B1 → B6, R2 → R11, B2 → B7, B3 → (not in revised Fig 5), R3 → R12, R4 → R13 (different path)",
+   "notes": [
+    "NEW TEXT, adapted from the revised manuscript. The Kumu slide described a path (perceived risk to quit intentions to quit attempts to quitting) that is not in the revised Fig 5; the revised diagram has loop R13 instead.",
+    "Arrow Comprehensiveness and reach of the menthol ban → Perceived health risks of unbanned tobacco products: Kumu showed Same, 1; revised diagram shows Opposite, -1."
+   ],
+   "changed": true
+  },
+  {
+   "n": 10,
+   "orig_title": "Menthol Bans are Associated with Increased NRT Sales",
+   "orig_text": "A key outcome of menthol cigarette sales restrictions is an increase in the sales of Nicotine Replacement Therapy (NRT) products. This suggests that when menthol cigarettes become less available, more individuals turn to cessation aids to help them quit smoking [4].\n\nMassachusetts implemented a statewide menthol cigarette sales restriction on June 1, 2020 [4]. A cohort study analyzing NRT product sales in Massachusetts compared to 25 other states found significant increases [4].\n\nFour-week NRT gum sales per 1000 adults who smoke cigarettes in Massachusetts increased by 643.11 pieces (or 12.9%) compared to comparison states after the policy's implementation [4]. When considering an \"anticipation period\" (January 1, 2020, to June 13, 2020) [4], the increase was even higher at 887.80 pieces [4].\n\nFour-week NRT lozenge sales per 1000 adults who smoke cigarettes in Massachusetts increased by 436.97 pieces (or 17.9%) compared to comparison states [4]. Similar to gum, sales were higher when the anticipation period was included [4].\n\nThese findings from Massachusetts suggest that a nationwide ban on menthol cigarettes in the US can increase NRT product use. There is need for interventions to strengthen cessation support for adults who smoke cigarettes and intend to quit [4].",
+   "title": "Menthol Bans are Associated with Increased NRT Sales",
+   "text": "A key outcome of menthol cigarette sales restrictions is an increase in the sales of Nicotine Replacement Therapy (NRT) products. This suggests that when menthol cigarettes become less available, more individuals turn to cessation aids to help them quit smoking [4].\n\nMassachusetts implemented a statewide menthol cigarette sales restriction on June 1, 2020 [4]. A cohort study analyzing NRT product sales in Massachusetts compared to 25 other states found significant increases [4].\n\nFour-week NRT gum sales per 1000 adults who smoke cigarettes in Massachusetts increased by 643.11 pieces (or 12.9%) compared to comparison states after the policy's implementation [4]. When considering an \"anticipation period\" (January 1, 2020, to June 13, 2020) [4], the increase was even higher at 887.80 pieces [4].\n\nFour-week NRT lozenge sales per 1000 adults who smoke cigarettes in Massachusetts increased by 436.97 pieces (or 17.9%) compared to comparison states [4]. Similar to gum, sales were higher when the anticipation period was included [4].\n\nThese findings from Massachusetts suggest that a nationwide ban on menthol cigarettes in the US can increase NRT product use. There is need for interventions to strengthen cessation support for adults who smoke cigarettes and intend to quit [4].",
+   "new": [
+    "Comprehensiveness and reach of the menthol ban → NRT Sales",
+    "NRT Sales → Nicotine Dependence",
+    "Nicotine Dependence → Menthol use"
+   ],
+   "gone": [],
+   "loops": "R1 → R10, B1 → B6, R2 → R11, B2 → B7, B3 → (not in revised Fig 5), R3 → R12, R4 → R13 (different path), R5 → R14",
+   "notes": [
+    "Arrow Comprehensiveness and reach of the menthol ban → NRT Sales: Kumu showed Same, 7.5; revised diagram shows Same, 2.5.",
+    "Arrow Nicotine Dependence → Menthol use: Kumu showed Same, 9.5; revised diagram shows Same, 6.5."
+   ],
+   "changed": false
+  }
+ ]
+}

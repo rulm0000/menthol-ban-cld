@@ -1,0 +1,881 @@
+{
+ "presentation": "Industry tactics to circumvent a menthol ban",
+ "slide_count": 9,
+ "slides": [
+  {
+   "n": 1,
+   "kind": "slide",
+   "title": "Motivating Factors for Industry Interference",
+   "text": "A decrease in menthol use as a result of a menthol ban decreases tobacco industry profit, both directly and by way of reduced total tobacco product sales.",
+   "nodes": [
+    "Menthol use",
+    "Total Tobacco Product Sales",
+    "Tobacco industry profit"
+   ],
+   "arrows": [
+    {
+     "from": "Menthol use",
+     "to": "Tobacco industry profit",
+     "color": "same",
+     "line": "solid",
+     "score": "0.5",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Total Tobacco Product Sales",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Total Tobacco Product Sales",
+     "to": "Tobacco industry profit",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [],
+   "notes": "Map took several seconds to render after load. Solid arrow Menthol use to profit carries 0.5; the two dotted Team Added arrows show no score."
+  },
+  {
+   "n": 2,
+   "kind": "slide",
+   "title": "Impact of Menthol Use on Ban Support",
+   "text": "Support for a menthol ban is typically lower among people who smoke menthol tobacco products. For this reason, lowering menthol use is associated with higher support for ban, which subsequently influences policy enforcement.",
+   "nodes": [
+    "Menthol use",
+    "Total Tobacco Product Sales",
+    "Tobacco industry profit",
+    "Support for flavor ban",
+    "Policy enforcement"
+   ],
+   "arrows": [
+    {
+     "from": "Menthol use",
+     "to": "Tobacco industry profit",
+     "color": "same",
+     "line": "solid",
+     "score": "0.5",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Total Tobacco Product Sales",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Total Tobacco Product Sales",
+     "to": "Tobacco industry profit",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-4",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Support for flavor ban",
+     "to": "Policy enforcement",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [],
+   "notes": "Map is cumulative: earlier slides' constructs and arrows remain visible; no arrow was seen greyed out, so all are recorded as normal. Dotted arrows show no score."
+  },
+  {
+   "n": 3,
+   "kind": "slide",
+   "title": "Impact of Menthol Use on Ban Support",
+   "text": "Reduced tobacco industry profits may motivate industry interference. Studies consistently found that flavor bans that include menthol are associated with reduced total tobacco product sales. In one study, a comprehensive flavored tobacco ban significantly reduced overall tobacco sales in the enforcement period compared to pre-policy levels [40]. Another study found a 25% decrease in total tobacco sales after a flavored tobacco sales restriction law [51]. Additionally, experimental conditions with a menthol flavor ban showed significantly lower cigarette purchasing rates compared to conditions without bans [42].\n\nAlthough evidence was slightly conflicted (two studies demonstrated no association between bans and total profit), our polarity consensus score showed a negative (-5.5) polarity. This score indicates that most evidence favors that menthol bans decrease total tobacco industry profit.",
+   "nodes": [
+    "Menthol use",
+    "Total Tobacco Product Sales",
+    "Tobacco industry profit",
+    "Support for flavor ban",
+    "Policy enforcement",
+    "Tobacco industry interference"
+   ],
+   "arrows": [
+    {
+     "from": "Menthol use",
+     "to": "Tobacco industry profit",
+     "color": "same",
+     "line": "solid",
+     "score": "0.5",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Total Tobacco Product Sales",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Total Tobacco Product Sales",
+     "to": "Tobacco industry profit",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-4",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Support for flavor ban",
+     "to": "Policy enforcement",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Tobacco industry profit",
+     "to": "Tobacco industry interference",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [],
+   "notes": "Map is cumulative: earlier slides' constructs and arrows remain visible; no arrow was seen greyed out, so all are recorded as normal. Dotted arrows show no score. Title repeats slide 2's title (as on the live site)."
+  },
+  {
+   "n": 4,
+   "kind": "slide",
+   "title": "Industry Attempts to Reduce Support for Ban",
+   "text": "Studies found that the tobacco industry uses several tactics, such as litigation, lobbying against flavored tobacco product bans, and developing alternative tobacco products, to counter the intended impacts of a menthol ban on reduced menthol cigarette use.\n\nFor example, when a menthol ban was proposed in Brazil, the tobacco industry argued that the ban would have negative economic consequences (e.g., job losses for farmers), alleged that the ban would increase illicit trade, used front groups, such as the Brazilian Association of Tobacco Growers (AFUBRA), to voice opposition and organize demonstrations, and carried out a massive response to the public consultation on the proposed ban [70].",
+   "nodes": [
+    "Menthol use",
+    "Total Tobacco Product Sales",
+    "Tobacco industry profit",
+    "Support for flavor ban",
+    "Policy enforcement",
+    "Tobacco industry interference",
+    "Development and Marketing of alternative tobacco products"
+   ],
+   "arrows": [
+    {
+     "from": "Menthol use",
+     "to": "Tobacco industry profit",
+     "color": "same",
+     "line": "solid",
+     "score": "0.5",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Total Tobacco Product Sales",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Total Tobacco Product Sales",
+     "to": "Tobacco industry profit",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-4",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Support for flavor ban",
+     "to": "Policy enforcement",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Tobacco industry profit",
+     "to": "Tobacco industry interference",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Tobacco industry interference",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Tobacco industry interference",
+     "to": "Policy enforcement",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Tobacco industry interference",
+     "to": "Development and Marketing of alternative tobacco products",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Policy enforcement",
+     "to": "Development and Marketing of alternative tobacco products",
+     "color": "same",
+     "line": "solid",
+     "score": "17",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [],
+   "notes": "Map is cumulative: earlier slides' constructs and arrows remain visible; no arrow was seen greyed out, so all are recorded as normal. Dotted arrows show no score. Score placement: the -2 beside Support for flavor ban is at the head of the red arc from interference; the -2 beside Policy enforcement is at the head of the red arrow from interference; 17 is at the head of the solid arc from Policy enforcement to Development and Marketing (zoomed and confirmed)."
+  },
+  {
+   "n": 5,
+   "kind": "slide",
+   "title": "Countering Industry Arguments",
+   "text": "The tobacco industry has argued that prohibiting the sale of menthol cigarettes will increase illicit trade. However, our review of the evidence challenges this claim. Evidence from large longitudinal and pre-post studies on real-world market behaviors found no significant increase in illicit markets following menthol bans in Canada and the Netherlands [25, 60, 85]. In addition, a policy analysis[79] suggested that a national (as opposed to local) menthol ban in the US could reduce illicit trade by eliminating interstate supply chains that currently sustain cross-border purchasing in localities with menthol bans (PCS +3.5) [2, 8, 25, 34, 40, 51, 75, 136]. Our causal loop diagram demonstrates that those with higher nicotine dependence have the greatest intentions to seek illicit menthol cigarettes post-ban (PCS +4) [95, 94]. A menthol ban may therefore reduce nicotine dependence among individuals who smoke (PCS -3) [6, 8, 36, 55] and in turn lower illicit purchasing intentions.\n\nThe tobacco industry also argues that a menthol ban is \"government overreach\" that infringes on \"adult choice\" [Ollie Ganz, 2025]. However, our diagram suggests that it is menthol cigarettes and their manufacturers that restrict individual autonomy. Menthol added to cigarettes increases nicotine dependence, lowering the odds that quit intentions or attempts lead to successful cessation [63]. A menthol ban would remove a product engineered to maximize nicotine dependence from the market and allow individuals more freedom to live a healthy life.",
+   "nodes": [],
+   "arrows": [],
+   "loops": [],
+   "notes": "Full-page text slide with no map and no left/right narrative pane; BACK and NEXT links at the bottom of the page. Only one page seen (no further sub-pages)."
+  },
+  {
+   "n": 6,
+   "kind": "slide",
+   "title": "Development of Tobacco Alternatives Increases Menthol Use",
+   "text": "The development and marketing of alternative tobacco products are associated with the increased availability of menthol accessories (e.g., crush balls, flavor drops) and subsequent increases in menthol use despite the menthol ban.\n\nIn Denmark, various flavor accessories (e.g., menthol filter sprays, drops, capsules, flavor stones, RYO cigarette tubes with menthol flavor) were introduced post-ban [12, 44, 45]. Across the EU and UK, flavor accessories like menthol-flavored infusion cards, filter tips, and capsule cigarillos were introduced [17, 44, 45, 60, 68]. Many of these flavor accessories or \"non-menthol\" alternatives are not covered by existing tobacco control laws because they do not contain nicotine or tobacco, or they exploit ambiguities in the definition of \"characterizing flavor\" [12, 85, 97, 17, 44, 45, 60, 73]\n\nThese ban-compliant menthol accessories sustain menthol use post-ban. By counteracting the ban, the availability of menthol accessories creates a balancing loop (B1).",
+   "nodes": [
+    "Menthol use",
+    "Total Tobacco Product Sales",
+    "Tobacco industry profit",
+    "Support for flavor ban",
+    "Policy enforcement",
+    "Tobacco industry interference",
+    "Development and Marketing of alternative tobacco products",
+    "Menthol accessories"
+   ],
+   "arrows": [
+    {
+     "from": "Menthol use",
+     "to": "Tobacco industry profit",
+     "color": "same",
+     "line": "solid",
+     "score": "0.5",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Total Tobacco Product Sales",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Total Tobacco Product Sales",
+     "to": "Tobacco industry profit",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-4",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Support for flavor ban",
+     "to": "Policy enforcement",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Tobacco industry profit",
+     "to": "Tobacco industry interference",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Tobacco industry interference",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Tobacco industry interference",
+     "to": "Policy enforcement",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Tobacco industry interference",
+     "to": "Development and Marketing of alternative tobacco products",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Policy enforcement",
+     "to": "Development and Marketing of alternative tobacco products",
+     "color": "same",
+     "line": "solid",
+     "score": "17",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Development and Marketing of alternative tobacco products",
+     "to": "Menthol accessories",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol accessories",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "B1"
+   ],
+   "notes": "Map is cumulative: earlier slides' constructs and arrows remain visible; no arrow was seen greyed out, so all are recorded as normal. Dotted arrows show no score."
+  },
+  {
+   "n": 7,
+   "kind": "slide",
+   "title": "Development of Tobacco Alternatives Increases Menthol Use",
+   "text": "Another alternative product the industry introduces is synthetic cooling agents like WS-3, which activate the same cold/menthol receptors (TRPM8) in sensory neurons, creating a cooling effect similar to menthol but often without its characteristic \"minty\" odor [48, 50, 73]. The tobacco industry's own flavor associations classify synthetic cooling agents as flavor chemicals [49].",
+   "nodes": [
+    "Menthol use",
+    "Total Tobacco Product Sales",
+    "Tobacco industry profit",
+    "Support for flavor ban",
+    "Policy enforcement",
+    "Tobacco industry interference",
+    "Development and Marketing of alternative tobacco products",
+    "Menthol accessories",
+    "Menthol replaced by synthetic cooling agents"
+   ],
+   "arrows": [
+    {
+     "from": "Menthol use",
+     "to": "Tobacco industry profit",
+     "color": "same",
+     "line": "solid",
+     "score": "0.5",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Total Tobacco Product Sales",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Total Tobacco Product Sales",
+     "to": "Tobacco industry profit",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-4",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Support for flavor ban",
+     "to": "Policy enforcement",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Tobacco industry profit",
+     "to": "Tobacco industry interference",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Tobacco industry interference",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Tobacco industry interference",
+     "to": "Policy enforcement",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Tobacco industry interference",
+     "to": "Development and Marketing of alternative tobacco products",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Policy enforcement",
+     "to": "Development and Marketing of alternative tobacco products",
+     "color": "same",
+     "line": "solid",
+     "score": "17",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Development and Marketing of alternative tobacco products",
+     "to": "Menthol accessories",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol accessories",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Development and Marketing of alternative tobacco products",
+     "to": "Menthol replaced by synthetic cooling agents",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol replaced by synthetic cooling agents",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "B1",
+    "B2"
+   ],
+   "notes": "Map is cumulative: earlier slides' constructs and arrows remain visible; no arrow was seen greyed out, so all are recorded as normal. Dotted arrows show no score."
+  },
+  {
+   "n": 8,
+   "kind": "slide",
+   "title": "Development of Tobacco Alternatives Increases Menthol Use",
+   "text": "Increased development and marketing of alternative tobacco products may lead to increased availability of \"non-menthol\" menthol cigarettes (ambiguous flavored mentholated cigarettes). Given that these products are available post-ban implementation, they also balance the effect (B2) of a ban and retain menthol users post-ban.",
+   "nodes": [
+    "Menthol use",
+    "Total Tobacco Product Sales",
+    "Tobacco industry profit",
+    "Support for flavor ban",
+    "Policy enforcement",
+    "Tobacco industry interference",
+    "Development and Marketing of alternative tobacco products",
+    "Menthol accessories",
+    "Menthol replaced by synthetic cooling agents",
+    "Availability of flavor-ambiguous menthol cigarettes"
+   ],
+   "arrows": [
+    {
+     "from": "Menthol use",
+     "to": "Tobacco industry profit",
+     "color": "same",
+     "line": "solid",
+     "score": "0.5",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Total Tobacco Product Sales",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Total Tobacco Product Sales",
+     "to": "Tobacco industry profit",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-4",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Support for flavor ban",
+     "to": "Policy enforcement",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Tobacco industry profit",
+     "to": "Tobacco industry interference",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Tobacco industry interference",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Tobacco industry interference",
+     "to": "Policy enforcement",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Tobacco industry interference",
+     "to": "Development and Marketing of alternative tobacco products",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Policy enforcement",
+     "to": "Development and Marketing of alternative tobacco products",
+     "color": "same",
+     "line": "solid",
+     "score": "17",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Development and Marketing of alternative tobacco products",
+     "to": "Menthol accessories",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol accessories",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Development and Marketing of alternative tobacco products",
+     "to": "Menthol replaced by synthetic cooling agents",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol replaced by synthetic cooling agents",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Development and Marketing of alternative tobacco products",
+     "to": "Availability of flavor-ambiguous menthol cigarettes",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Availability of flavor-ambiguous menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "notes": "Map is cumulative: earlier slides' constructs and arrows remain visible; no arrow was seen greyed out, so all are recorded as normal. Dotted arrows show no score. Narrative says (B2) but the map labels this new loop B3 (B2 is on the synthetic cooling agents loop)."
+  },
+  {
+   "n": 9,
+   "kind": "slide",
+   "title": "Use of Menthol-Like Labels and Packages to Circumvent Ban",
+   "text": "To mitigate the impact of a menthol ban on tobacco industry sales and profits, the tobacco industry creates non-menthol menthol products to encourage smokers to transition from menthol tobacco products to non-mentholated tobacco products. By increasing the availability and marketing of products with labels and packages that look like menthol but are actually non-menthol products, the tobacco industry recaptures consumers in continuing tobacco use to increase sales and industry profit. Examples of labels and packages that look like menthol include:\n\n1. Use of Green Color to Imply Menthol [9, 13]\n2. Use of Blue and Silver Colors to Imply Menthol [9]\n3. Use of Descriptors and Imagery to Suggest Menthol, such as 'smooth', freshness, or 'blue' [9, 12, 13, 73, 80, 126]\n\nThese menthol-like packages aid in transitioning menthol smokers to non-menthol smoking, which reinforces the effect of the ban on reducing menthol use (R1) but ultimately reduces menthol users' ability to quit all tobacco.",
+   "nodes": [
+    "Menthol use",
+    "Total Tobacco Product Sales",
+    "Tobacco industry profit",
+    "Support for flavor ban",
+    "Policy enforcement",
+    "Tobacco industry interference",
+    "Development and Marketing of alternative tobacco products",
+    "Menthol accessories",
+    "Menthol replaced by synthetic cooling agents",
+    "Availability of flavor-ambiguous menthol cigarettes",
+    "Labels and packages that look like menthol (e.g., color, language)",
+    "Non-menthol smoking (cigarette/LCC)"
+   ],
+   "arrows": [
+    {
+     "from": "Menthol use",
+     "to": "Tobacco industry profit",
+     "color": "same",
+     "line": "solid",
+     "score": "0.5",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Total Tobacco Product Sales",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Total Tobacco Product Sales",
+     "to": "Tobacco industry profit",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-4",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Support for flavor ban",
+     "to": "Policy enforcement",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Tobacco industry profit",
+     "to": "Tobacco industry interference",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Tobacco industry interference",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Tobacco industry interference",
+     "to": "Policy enforcement",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Tobacco industry interference",
+     "to": "Development and Marketing of alternative tobacco products",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Policy enforcement",
+     "to": "Development and Marketing of alternative tobacco products",
+     "color": "same",
+     "line": "solid",
+     "score": "17",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Development and Marketing of alternative tobacco products",
+     "to": "Menthol accessories",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol accessories",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Development and Marketing of alternative tobacco products",
+     "to": "Menthol replaced by synthetic cooling agents",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol replaced by synthetic cooling agents",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Development and Marketing of alternative tobacco products",
+     "to": "Availability of flavor-ambiguous menthol cigarettes",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Availability of flavor-ambiguous menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Development and Marketing of alternative tobacco products",
+     "to": "Labels and packages that look like menthol (e.g., color, language)",
+     "color": "same",
+     "line": "solid",
+     "score": "0.5",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Labels and packages that look like menthol (e.g., color, language)",
+     "to": "Menthol use",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Labels and packages that look like menthol (e.g., color, language)",
+     "to": "Non-menthol smoking (cigarette/LCC)",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Non-menthol smoking (cigarette/LCC)",
+     "to": "Menthol use",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "B1",
+    "B2",
+    "B3",
+    "R1"
+   ],
+   "notes": "Map is cumulative: earlier slides' constructs and arrows remain visible; no arrow was seen greyed out, so all are recorded as normal. Dotted arrows show no score. Map re-zoomed on this slide. Non-menthol smoking to Menthol use is a dotted red arrow (no score). No closing slide: no Next control after slide 9; the info icon only opens an About the Author card."
+  }
+ ],
+ "differences_from_earlier_capture": [
+  "Slide count matches (9); titles and text match slide by slide.",
+  "Earlier capture's slide 9 numbered list appears as a numbered list on screen; text otherwise identical.",
+  "Slide 8 text says (B2) while map labels the loop B3 (earlier capture did not note this).",
+  "Earlier capture lists no map data; this capture adds nodes, arrows, scores and loops B1, B2, B3, R1.",
+  "No cover or closing slide exists in the live presentation."
+ ]
+}

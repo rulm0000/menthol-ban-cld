@@ -1,0 +1,813 @@
+{
+ "presentation": "Motivations for a menthol ban",
+ "slide_count": 7,
+ "slides": [
+  {
+   "n": 1,
+   "kind": "slide",
+   "title": "Impact of Flavor Preference",
+   "text": "Studies show that the use of menthol cigarettes is associated with an increased strength of preference for flavored products, which in turn may reinforce (R1) the use of menthol cigarettes [6, 112, 36, 45, 71, 82, 90, 94, 98].\n\nWhen menthol smokers were asked to switch to non-menthol cigarettes with the same amount of nicotine, they reported significantly fewer cigarettes smoked per day [6, 55, 71]. This suggests that removing menthol reduces the reinforcing value of the cigarettes [6, 55, 71].",
+   "nodes": [
+    "Menthol use",
+    "Strength of preference for flavored products"
+   ],
+   "arrows": [
+    {
+     "from": "Menthol use",
+     "to": "Strength of preference for flavored products",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Strength of preference for flavored products",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "R1"
+   ],
+   "notes": ""
+  },
+  {
+   "n": 2,
+   "kind": "slide",
+   "title": "Impact of Minty Taste/Cooling Sensation",
+   "text": "Menthol cigarettes have a minty taste and a cooling sensation for the throat, which in turn reduces the harshness of cigarette smoking and may also reinforce menthol cigarette use (R2).\n\nMenthol, whether naturally derived or manufactured, possesses local anesthetic properties and activates the TRPM8 cold/menthol receptor in sensory neurons found in the airways [45, 48, 50]. This creates a cooling and soothing sensation in the throat and airways [83, 48, 94].\n\nThis cooling effect masks the harshness and irritation of inhaled tobacco smoke [6, 17, 26, 45, 73, 94, 95]. Smokers describe non-menthol cigarettes as \"strong, harsh, and 'gross'\" [90], and that smoking non-menthol cigarettes \"feels unnatural and you start kinda choking\" [90], or causes them to \"cough\" [90]. In contrast, menthol cigarettes are perceived as \"minty,' 'cool,' 'fresh,' and 'refreshing,'\" [90] making them \"smoother' and 'easier to inhale'\" [90].",
+   "nodes": [
+    "Menthol use",
+    "Strength of preference for flavored products",
+    "Cooling sensation and minty taste",
+    "Harshness of smoking"
+   ],
+   "arrows": [
+    {
+     "from": "Menthol use",
+     "to": "Strength of preference for flavored products",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Strength of preference for flavored products",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Cooling sensation and minty taste",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Cooling sensation and minty taste",
+     "to": "Harshness of smoking",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Harshness of smoking",
+     "to": "Menthol use",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-2",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "R1",
+    "R2"
+   ],
+   "notes": ""
+  },
+  {
+   "n": 3,
+   "kind": "slide",
+   "title": "Menthol Enables Deeper Inhalation",
+   "text": "Studies demonstrate that the cooling sensation and minty taste of menthol cigarettes allows users to inhale smoke more deeply, potentially leading to a more rapid and intense delivery of nicotine [90, 126, 71, 45, 98].\n\nSome participants reported, \"you don’t even feel like you’re inhaling smoke. It’s like ice in your mouth, and I just like that\" [90].",
+   "nodes": [
+    "Menthol use",
+    "Strength of preference for flavored products",
+    "Cooling sensation and minty taste",
+    "Harshness of smoking",
+    "Ability to inhale more deeply, feel more effects and faster"
+   ],
+   "arrows": [
+    {
+     "from": "Menthol use",
+     "to": "Strength of preference for flavored products",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Strength of preference for flavored products",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Cooling sensation and minty taste",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Cooling sensation and minty taste",
+     "to": "Harshness of smoking",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Harshness of smoking",
+     "to": "Menthol use",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Cooling sensation and minty taste",
+     "to": "Ability to inhale more deeply, feel more effects and faster",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "R1",
+    "R2"
+   ],
+   "notes": ""
+  },
+  {
+   "n": 4,
+   "kind": "slide",
+   "title": "Impact of Nicotine Dependence on Menthol Use",
+   "text": "The perceived smoothness allows users to inhale smoke more deeply and hold it longer [34, 88]. This can lead to a more rapid and intense delivery of nicotine to the brain and potentially greater systemic nicotine exposure by affecting nicotine metabolism [9].\n\nThis enhanced nicotine delivery contributes to higher levels of nicotine dependence among menthol smokers compared to non-menthol smokers [9, 34, 30, 36, 71, 79, 82, 97, 45], which can reinforce menthol use (R4, R5).",
+   "nodes": [
+    "Menthol use",
+    "Strength of preference for flavored products",
+    "Cooling sensation and minty taste",
+    "Harshness of smoking",
+    "Ability to inhale more deeply, feel more effects and faster",
+    "Number of nicotinic receptors in the brain",
+    "Nicotine Dependence"
+   ],
+   "arrows": [
+    {
+     "from": "Menthol use",
+     "to": "Strength of preference for flavored products",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Strength of preference for flavored products",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Cooling sensation and minty taste",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Cooling sensation and minty taste",
+     "to": "Harshness of smoking",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Harshness of smoking",
+     "to": "Menthol use",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Cooling sensation and minty taste",
+     "to": "Ability to inhale more deeply, feel more effects and faster",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Number of nicotinic receptors in the brain",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Number of nicotinic receptors in the brain",
+     "to": "Nicotine Dependence",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Ability to inhale more deeply, feel more effects and faster",
+     "to": "Nicotine Dependence",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Nicotine Dependence",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "solid",
+     "score": "9.5",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "R1",
+    "R2",
+    "R4",
+    "R5"
+   ],
+   "notes": ""
+  },
+  {
+   "n": 5,
+   "kind": "slide",
+   "title": "Nicotine Dependence Impedes Quitting",
+   "text": "Individuals with higher nicotine dependence have been shown to have lower odds of expressing intentions to quit if menthol were banned [30]. For instance, one study found that intentions to completely quit tobacco use in the event of a menthol ban were least prevalent (44.5%) among menthol smokers who smoked a pack or more per day [88].\n\nSmokers with higher nicotine dependence are also more likely to report intentions to seek illicit menthol cigarette if they are banned [94, 96].",
+   "nodes": [
+    "Menthol use",
+    "Strength of preference for flavored products",
+    "Cooling sensation and minty taste",
+    "Harshness of smoking",
+    "Ability to inhale more deeply, feel more effects and faster",
+    "Number of nicotinic receptors in the brain",
+    "Nicotine Dependence",
+    "Menthol cigarette users quitting altogether",
+    "Quit Attempts",
+    "Intentions to Quit"
+   ],
+   "arrows": [
+    {
+     "from": "Menthol use",
+     "to": "Strength of preference for flavored products",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Strength of preference for flavored products",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Cooling sensation and minty taste",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Cooling sensation and minty taste",
+     "to": "Harshness of smoking",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Harshness of smoking",
+     "to": "Menthol use",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Cooling sensation and minty taste",
+     "to": "Ability to inhale more deeply, feel more effects and faster",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Number of nicotinic receptors in the brain",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Number of nicotinic receptors in the brain",
+     "to": "Nicotine Dependence",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Ability to inhale more deeply, feel more effects and faster",
+     "to": "Nicotine Dependence",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Nicotine Dependence",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "solid",
+     "score": "9.5",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol cigarette users quitting altogether",
+     "to": "Menthol use",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Quit Attempts",
+     "to": "Menthol cigarette users quitting altogether",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Quit Attempts",
+     "to": "Intentions to Quit",
+     "color": "same",
+     "line": "solid",
+     "score": "2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Intentions to Quit",
+     "to": "Quit Attempts",
+     "color": "same",
+     "line": "solid",
+     "score": "5",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Nicotine Dependence",
+     "to": "Intentions to Quit",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-5",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Nicotine Dependence",
+     "to": "Menthol cigarette users quitting altogether",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-1",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "R1",
+    "R2",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "notes": "Arrow directions from arrowheads; Quit Attempts/Intentions to Quit pair (2 and 5) read from curved arrows."
+  },
+  {
+   "n": 6,
+   "kind": "slide",
+   "title": "Menthol Use Leads to Early Smoking Intiation",
+   "text": "Studies show that young adults who use menthol cigarettes exhibit heavier smoking patterns and greater nicotine dependence during adolescence [30, 32, 36, 79, 88, 97].\nThe reduced harshness and improved appeal of menthol cigarettes are critical for facilitating smoking initiation, particularly among youth and new smokers [6, 7, 17, 26, 42, 46, 48, 50, 90, 94]. It makes the initial experience of smoking less aversive, making it easier for non-smokers to progress to regular use [26, 45, 90].\n\nMenthol is associated with the perception of reduced harm, especially during initiation. Some young people initially believed menthol cigarettes were \"less harmful\" because they were \"smoother\" [34, 32, 90]. One participant said, \"I thought that they were less harmful. Like when I first started smoking and just because you are inhaling it and it just feels like cool instead of like smoke that makes you cough\" [90].",
+   "nodes": [
+    "Menthol use",
+    "Strength of preference for flavored products",
+    "Cooling sensation and minty taste",
+    "Harshness of smoking",
+    "Ability to inhale more deeply, feel more effects and faster",
+    "Number of nicotinic receptors in the brain",
+    "Nicotine Dependence",
+    "Menthol cigarette users quitting altogether",
+    "Quit Attempts",
+    "Intentions to Quit",
+    "Early Initiation of menthol cigarettes"
+   ],
+   "arrows": [
+    {
+     "from": "Menthol use",
+     "to": "Strength of preference for flavored products",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Strength of preference for flavored products",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Cooling sensation and minty taste",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Cooling sensation and minty taste",
+     "to": "Harshness of smoking",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Harshness of smoking",
+     "to": "Menthol use",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Cooling sensation and minty taste",
+     "to": "Ability to inhale more deeply, feel more effects and faster",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Number of nicotinic receptors in the brain",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Number of nicotinic receptors in the brain",
+     "to": "Nicotine Dependence",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Ability to inhale more deeply, feel more effects and faster",
+     "to": "Nicotine Dependence",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Nicotine Dependence",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "solid",
+     "score": "9.5",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol cigarette users quitting altogether",
+     "to": "Menthol use",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Quit Attempts",
+     "to": "Menthol cigarette users quitting altogether",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Quit Attempts",
+     "to": "Intentions to Quit",
+     "color": "same",
+     "line": "solid",
+     "score": "2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Intentions to Quit",
+     "to": "Quit Attempts",
+     "color": "same",
+     "line": "solid",
+     "score": "5",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Nicotine Dependence",
+     "to": "Intentions to Quit",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-5",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Nicotine Dependence",
+     "to": "Menthol cigarette users quitting altogether",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Harshness of smoking",
+     "to": "Early Initiation of menthol cigarettes",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Early Initiation of menthol cigarettes",
+     "to": "Nicotine Dependence",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "notes": "Early Initiation -> Nicotine Dependence dotted arc runs along the bottom and overlaps the R5 arc near Nicotine Dependence; endpoint read from arrowhead. DOM shows first two paragraphs of text separated by a single newline (kept as a newline)."
+  },
+  {
+   "n": 7,
+   "kind": "slide",
+   "title": "",
+   "text": "",
+   "nodes": [
+    "Menthol use",
+    "Strength of preference for flavored products",
+    "Cooling sensation and minty taste",
+    "Harshness of smoking",
+    "Ability to inhale more deeply, feel more effects and faster",
+    "Number of nicotinic receptors in the brain",
+    "Nicotine Dependence",
+    "Menthol cigarette users quitting altogether",
+    "Quit Attempts",
+    "Intentions to Quit",
+    "Early Initiation of menthol cigarettes",
+    "Poor health outcomes",
+    "Support for flavor ban"
+   ],
+   "arrows": [
+    {
+     "from": "Menthol use",
+     "to": "Strength of preference for flavored products",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Strength of preference for flavored products",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Cooling sensation and minty taste",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Cooling sensation and minty taste",
+     "to": "Harshness of smoking",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Harshness of smoking",
+     "to": "Menthol use",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Cooling sensation and minty taste",
+     "to": "Ability to inhale more deeply, feel more effects and faster",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Number of nicotinic receptors in the brain",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Number of nicotinic receptors in the brain",
+     "to": "Nicotine Dependence",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Ability to inhale more deeply, feel more effects and faster",
+     "to": "Nicotine Dependence",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Nicotine Dependence",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "solid",
+     "score": "9.5",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol cigarette users quitting altogether",
+     "to": "Menthol use",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Quit Attempts",
+     "to": "Menthol cigarette users quitting altogether",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Quit Attempts",
+     "to": "Intentions to Quit",
+     "color": "same",
+     "line": "solid",
+     "score": "2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Intentions to Quit",
+     "to": "Quit Attempts",
+     "color": "same",
+     "line": "solid",
+     "score": "5",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Nicotine Dependence",
+     "to": "Intentions to Quit",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-5",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Nicotine Dependence",
+     "to": "Menthol cigarette users quitting altogether",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Harshness of smoking",
+     "to": "Early Initiation of menthol cigarettes",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Early Initiation of menthol cigarettes",
+     "to": "Nicotine Dependence",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Poor health outcomes",
+     "to": "Support for flavor ban",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Poor health outcomes",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Early Initiation of menthol cigarettes",
+     "to": "Support for flavor ban",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-4",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "notes": "Final slide has no narrative pane and no closing links in the embed: it shows the full map (adds Poor health outcomes and Support for flavor ban, the latter drawn in blue = Environmental). No Next control. Info (i) button only opens an About the Author panel (Clayton Ulm). Earlier-slide arrows are all drawn at full strength (no faded styling) on every slide."
+  }
+ ],
+ "differences_from_earlier_capture": [
+  "No cover slide appeared in the embed (it opens directly on 'Impact of Flavor Preference'); earlier capture mentioned a cover with title/subtitle/image.",
+  "Slides 1-6: titles and wording match the earlier capture exactly (including typo 'Intiation').",
+  "Slide 7: earlier capture listed a closing slide linking to the other four narratives; live embed slide 7 is a text-free full-map slide with no links and no further Next. Slide count is 7 either way but the content of 7 differs.",
+  "Earlier capture had no map data; this file adds nodes/arrows/scores."
+ ]
+}

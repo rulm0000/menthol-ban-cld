@@ -1,0 +1,1327 @@
+{
+ "presentation": "Menthol ban impacts",
+ "slide_count": 10,
+ "slides": [
+  {
+   "n": 1,
+   "kind": "slide",
+   "title": "Ban Comprehensiveness Drives Retailer Compliance",
+   "text": "High menthol ban comprehensiveness and reach encourage retailer compliance [104, 87, 112, 117, 141]. Increased retailer compliance decreases the availability of menthol cigarettes and subsequent menthol use [104, 46, 112, 117].\n\nStudies in various locations, including San Francisco, New York City, Providence, Boston, Lowell, Minneapolis, St. Paul, and Ontario, Canada, have shown that local flavored tobacco sales restrictions effectively reduce the retail presence and/or sales of flavored tobacco [104, 46, 133, 117, 112, 68]. California's local flavor ordinances, for example, were associated with a decrease in the retail availability of these products and reduced retail advertising [104, 46].\n\nComprehensive bans are associated with a decline in menthol tobacco use at the population level [104, 6, 33, 46, 47, 59, 66, 88, 92, 94]. Ontario's province-wide ban on menthol cigarettes was associated with a reduction in sales of both menthol and non-menthol cigarettes [104, 26]. New York, Lowell, and San Francisco observed reductions in both flavored and non-flavored tobacco use after their local flavor sales restrictions [104]. Massachusetts' menthol ban was associated with a significant decline in overall cigarette sales [2]. In England, the prevalence of menthol or capsule cigarette smoking among youth decreased substantially from 12.1% to 3.0% after the ban [36]. In a Massachusetts study, 71% of participants reported purchasing and smoking fewer menthol cigarettes, and smoked an average of 8 fewer cigarettes per day at 6 months post-ban [7].",
+   "nodes": [
+    "Comprehensiveness and reach of the menthol ban",
+    "Retailer Compliance",
+    "Availability of menthol cigarettes",
+    "Menthol use"
+   ],
+   "arrows": [
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Retailer Compliance",
+     "color": "same",
+     "line": "solid",
+     "score": "3",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Retailer Compliance",
+     "to": "Availability of menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Availability of menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [],
+   "notes": "Map is cumulative from here on: each slide adds arrows to the previous ones. Score numbers appear to be the step numbers/weights drawn beside arrowheads. Emphasis: arrows new on this slide are 'normal'; earlier ones appear lighter ('faded')."
+  },
+  {
+   "n": 2,
+   "kind": "slide",
+   "title": "",
+   "text": "Lowered menthol use may increase ban support since menthol smokers tend to oppose menthol cigarette bans [59, 74, 94, 98].",
+   "nodes": [
+    "Comprehensiveness and reach of the menthol ban",
+    "Retailer Compliance",
+    "Availability of menthol cigarettes",
+    "Menthol use",
+    "Support for flavor ban"
+   ],
+   "arrows": [
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Retailer Compliance",
+     "color": "same",
+     "line": "solid",
+     "score": "3",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Retailer Compliance",
+     "to": "Availability of menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Availability of menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-4",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [],
+   "notes": "Emphasis: arrows new on this slide are 'normal'; earlier ones appear lighter ('faded')."
+  },
+  {
+   "n": 3,
+   "kind": "slide",
+   "title": "Menthol Ban Comprehensiveness is Self-Reinforcing",
+   "text": "Study findings suggest a positive feedback loop (R1) where the more comprehensive a ban on menthol is, the more effective it becomes, leading to increased public support, which in turn enables further strengthening of the policy [104, 7, 30, 59, 74, 82, 88].",
+   "nodes": [
+    "Comprehensiveness and reach of the menthol ban",
+    "Retailer Compliance",
+    "Availability of menthol cigarettes",
+    "Menthol use",
+    "Support for flavor ban"
+   ],
+   "arrows": [
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Retailer Compliance",
+     "color": "same",
+     "line": "solid",
+     "score": "3",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Retailer Compliance",
+     "to": "Availability of menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Availability of menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-4",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Support for flavor ban",
+     "to": "Comprehensiveness and reach of the menthol ban",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "R1"
+   ],
+   "notes": "Support for flavor ban -> Comprehensiveness: long outer arc; arrowhead at Comprehensiveness, score label '1' beside it; start point at Support for flavor ban. Emphasis: arrows new on this slide are 'normal'; earlier ones appear lighter ('faded')."
+  },
+  {
+   "n": 4,
+   "kind": "slide",
+   "title": "Support for Ban may Increase Over Time",
+   "text": "Reduced menthol use decreases tobacco taxes, which in turn leads to less tobacco control program funding,\n\nThe tobacco industry frequently argues that menthol bans will lead to generating less \"tax revenue and Master Settlement Agreement payments\" due to an increase in illicit trade [79, 85, 25, 60]. While public health benefits are seen as outweighing this [6, 7, 26, 32, 47, 54, 55, 65, 66, 74, 92, 94, 95], the concern exists [79].\n\nHowever, our polarity consensus score suggested no consistent evidence that menthol bans are associated with increases in illicit purchasing of banned products (see online supplemental text S6).",
+   "nodes": [
+    "Comprehensiveness and reach of the menthol ban",
+    "Retailer Compliance",
+    "Availability of menthol cigarettes",
+    "Menthol use",
+    "Support for flavor ban",
+    "Strength/funding of tobacco control programs",
+    "Tobacco Taxes"
+   ],
+   "arrows": [
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Retailer Compliance",
+     "color": "same",
+     "line": "solid",
+     "score": "3",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Retailer Compliance",
+     "to": "Availability of menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Availability of menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-4",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Support for flavor ban",
+     "to": "Comprehensiveness and reach of the menthol ban",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Strength/funding of tobacco control programs",
+     "to": "Comprehensiveness and reach of the menthol ban",
+     "color": "same",
+     "line": "solid",
+     "score": "4",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Tobacco Taxes",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Tobacco Taxes",
+     "to": "Strength/funding of tobacco control programs",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Strength/funding of tobacco control programs",
+     "to": "Support for flavor ban",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "R1",
+    "B1"
+   ],
+   "notes": "Narrative text ends with a trailing comma exactly as shown on the slide. Score labels '4' and '1' sit together at the Comprehensiveness node; assigned 4 to the Strength/funding arc and 1 to the Support arc. Dotted arrows are same-polarity (lavender) Team Added style. Emphasis: arrows new on this slide are 'normal'; earlier ones appear lighter ('faded')."
+  },
+  {
+   "n": 5,
+   "kind": "slide",
+   "title": "Retailer Licenses Density",
+   "text": "High ban comprehensiveness is associated with an increase in retailers dropping licenses and reduced availability of menthol cigarettes.\n\nFollowing Massachusetts' statewide flavor ban, the number of new tobacco retail licenses issued decreased by 52.9% (from 1831 to 968) in the post-ban period (October 2020-August 2021) compared to the pre-ban period (October 2018-August 2019) [128]. The overall number of tobacco retail shops in Massachusetts experienced a slight decrease of 5.8% during the two-year license renewal period after the ban, suggesting the law contributed to reducing the total number of tobacco retail shops [128].",
+   "nodes": [
+    "Comprehensiveness and reach of the menthol ban",
+    "Retailer Compliance",
+    "Availability of menthol cigarettes",
+    "Menthol use",
+    "Support for flavor ban",
+    "Strength/funding of tobacco control programs",
+    "Tobacco Taxes",
+    "Retailers dropping tobacco licenses"
+   ],
+   "arrows": [
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Retailer Compliance",
+     "color": "same",
+     "line": "solid",
+     "score": "3",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Retailer Compliance",
+     "to": "Availability of menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Availability of menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-4",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Support for flavor ban",
+     "to": "Comprehensiveness and reach of the menthol ban",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Strength/funding of tobacco control programs",
+     "to": "Comprehensiveness and reach of the menthol ban",
+     "color": "same",
+     "line": "solid",
+     "score": "4",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Tobacco Taxes",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Tobacco Taxes",
+     "to": "Strength/funding of tobacco control programs",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Strength/funding of tobacco control programs",
+     "to": "Support for flavor ban",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Retailers dropping tobacco licenses",
+     "color": "same",
+     "line": "solid",
+     "score": "2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Retailers dropping tobacco licenses",
+     "to": "Availability of menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "R1",
+    "B1",
+    "R2"
+   ],
+   "notes": "Retailers dropping tobacco licenses -> Availability of menthol cigarettes is a dotted pink (opposite, Team Added) arrow. Emphasis: arrows new on this slide are 'normal'; earlier ones appear lighter ('faded')."
+  },
+  {
+   "n": 6,
+   "kind": "slide",
+   "title": "Health Improvements",
+   "text": "Our polarity consensus score showed a negative (-8.5) polarity whereby Increased menthol ban comprehensiveness and reach reduces poor health outcomes by reducing menthol use.\n\nEvidence demonstrates that menthol bans are effective at adverting poor health outcomes. A simulation study projected that a menthol cigarette ban would result in approximately 3.96 million life years lost averted between 2021 and 2060 [47].\n\nSmokers acknowledge that a ban would be good for public health because it would reduce the overall number of smokers and associated health costs [7, 32, 47, 66]. Further, those who report that cigarettes containing additives are more harmful that additive-free cigarettes are more likely to support a ban on menthol cigarettes [59].\n\nHowever, as poor health outcomes decrease, people may become less motivated to support a menthol ban, which reduces ban comprehensiveness and reach. This forms a balancing loop (B2). As menthol bans reduce smoking-attributable poor health, the issue may become less visible to the public. Reduced attention may lead to a decline in support for the ban over time.",
+   "nodes": [
+    "Comprehensiveness and reach of the menthol ban",
+    "Retailer Compliance",
+    "Availability of menthol cigarettes",
+    "Menthol use",
+    "Support for flavor ban",
+    "Strength/funding of tobacco control programs",
+    "Tobacco Taxes",
+    "Retailers dropping tobacco licenses",
+    "Poor health outcomes"
+   ],
+   "arrows": [
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Retailer Compliance",
+     "color": "same",
+     "line": "solid",
+     "score": "3",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Retailer Compliance",
+     "to": "Availability of menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Availability of menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-4",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Support for flavor ban",
+     "to": "Comprehensiveness and reach of the menthol ban",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Strength/funding of tobacco control programs",
+     "to": "Comprehensiveness and reach of the menthol ban",
+     "color": "same",
+     "line": "solid",
+     "score": "4",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Tobacco Taxes",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Tobacco Taxes",
+     "to": "Strength/funding of tobacco control programs",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Strength/funding of tobacco control programs",
+     "to": "Support for flavor ban",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Retailers dropping tobacco licenses",
+     "color": "same",
+     "line": "solid",
+     "score": "2",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Retailers dropping tobacco licenses",
+     "to": "Availability of menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Poor health outcomes",
+     "to": "Support for flavor ban",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Poor health outcomes",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "R1",
+    "B1",
+    "R2",
+    "B2"
+   ],
+   "notes": "Emphasis: arrows new on this slide are 'normal'; earlier ones appear lighter ('faded')."
+  },
+  {
+   "n": 7,
+   "kind": "slide",
+   "title": "Market Availability of Menthol Alternative Reduces Ban Support",
+   "text": "Minneapolis saw a significant reduction in the availability of ambiguously named tobacco products after its policy implementation [105].",
+   "nodes": [
+    "Comprehensiveness and reach of the menthol ban",
+    "Retailer Compliance",
+    "Availability of menthol cigarettes",
+    "Menthol use",
+    "Support for flavor ban",
+    "Strength/funding of tobacco control programs",
+    "Tobacco Taxes",
+    "Retailers dropping tobacco licenses",
+    "Poor health outcomes",
+    "Availability of flavor-ambiguous menthol cigarettes"
+   ],
+   "arrows": [
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Retailer Compliance",
+     "color": "same",
+     "line": "solid",
+     "score": "3",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Retailer Compliance",
+     "to": "Availability of menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Availability of menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-4",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Support for flavor ban",
+     "to": "Comprehensiveness and reach of the menthol ban",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Strength/funding of tobacco control programs",
+     "to": "Comprehensiveness and reach of the menthol ban",
+     "color": "same",
+     "line": "solid",
+     "score": "4",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Tobacco Taxes",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Tobacco Taxes",
+     "to": "Strength/funding of tobacco control programs",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Strength/funding of tobacco control programs",
+     "to": "Support for flavor ban",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Retailers dropping tobacco licenses",
+     "color": "same",
+     "line": "solid",
+     "score": "2",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Retailers dropping tobacco licenses",
+     "to": "Availability of menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Poor health outcomes",
+     "to": "Support for flavor ban",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Poor health outcomes",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Availability of flavor-ambiguous menthol cigarettes",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-0.5",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Retailers dropping tobacco licenses",
+     "to": "Availability of flavor-ambiguous menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Availability of flavor-ambiguous menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "R1",
+    "B1",
+    "R2",
+    "B2",
+    "B3"
+   ],
+   "notes": "Retailer Compliance node shows a box outline (hover artifact), not a slide feature. Emphasis: arrows new on this slide are 'normal'; earlier ones appear lighter ('faded')."
+  },
+  {
+   "n": 8,
+   "kind": "slide",
+   "title": "Menthol Ban Strength and Comprehensiveness Increases Non-Menthol Product Smoking.",
+   "text": "Menthol ban comprehensiveness and reach is associated with increased availability of non-menthol tobacco products, and subsequent increases in non-menthol smoking (e.g., non-menthol cigarettes and LCCs).\n\nIn response to strong and comprehensive menthol bans, the tobacco industry also employs tactics to encourage switching to non-menthol products. They have also encouraged switching to their same-brand non-menthol products [13, 45].\n\nIncreases in non-menthol smoking are associated with decreased menthol use, as people who smoke menthol products transition to non-menthol products under a menthol ban [6, 26, 54]. The availability and marketing of these non-menthol alternatives facilitate a transition of menthol smokers to non-menthol products, thereby decreasing their actual menthol use [126, 73, 13, 42, 88]. In Canada, after menthol bans, 59.1% of pre-ban menthol smokers switched to non-menthol cigarettes at follow-up [26]. In the Netherlands, approximately 70% of post-ban smokers who self-reported using a menthol brand were actually using a non-menthol replacement brand [60].\n\nEmpirical studies simulating a menthol ban have also found that a large majority of menthol smokers switched to non-menthol cigarettes rather than quitting entirely [6, 54, 53, 94, 95, 32]. In Massachusetts, some participants who continued to smoke post-ban either switched to smoking non-menthol cigarettes or continued smoking menthol cigarettes acquired from across the border [7, 4, 32].",
+   "nodes": [
+    "Comprehensiveness and reach of the menthol ban",
+    "Retailer Compliance",
+    "Availability of menthol cigarettes",
+    "Menthol use",
+    "Support for flavor ban",
+    "Strength/funding of tobacco control programs",
+    "Tobacco Taxes",
+    "Retailers dropping tobacco licenses",
+    "Poor health outcomes",
+    "Availability of flavor-ambiguous menthol cigarettes",
+    "Availability of non-menthol tobacco products",
+    "Non-menthol smoking (cigarette/LCC)"
+   ],
+   "arrows": [
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Retailer Compliance",
+     "color": "same",
+     "line": "solid",
+     "score": "3",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Retailer Compliance",
+     "to": "Availability of menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Availability of menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-4",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Support for flavor ban",
+     "to": "Comprehensiveness and reach of the menthol ban",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Strength/funding of tobacco control programs",
+     "to": "Comprehensiveness and reach of the menthol ban",
+     "color": "same",
+     "line": "solid",
+     "score": "4",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Tobacco Taxes",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Tobacco Taxes",
+     "to": "Strength/funding of tobacco control programs",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Strength/funding of tobacco control programs",
+     "to": "Support for flavor ban",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Retailers dropping tobacco licenses",
+     "color": "same",
+     "line": "solid",
+     "score": "2",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Retailers dropping tobacco licenses",
+     "to": "Availability of menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Poor health outcomes",
+     "to": "Support for flavor ban",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Poor health outcomes",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Availability of flavor-ambiguous menthol cigarettes",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-0.5",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Retailers dropping tobacco licenses",
+     "to": "Availability of flavor-ambiguous menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Availability of flavor-ambiguous menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Availability of non-menthol tobacco products",
+     "color": "same",
+     "line": "solid",
+     "score": "2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Availability of non-menthol tobacco products",
+     "to": "Non-menthol smoking (cigarette/LCC)",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Non-menthol smoking (cigarette/LCC)",
+     "to": "Menthol use",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "R1",
+    "B1",
+    "R2",
+    "B2",
+    "B3",
+    "R3"
+   ],
+   "notes": "Emphasis: arrows new on this slide are 'normal'; earlier ones appear lighter ('faded')."
+  },
+  {
+   "n": 9,
+   "kind": "slide",
+   "title": "Increased Quitting Success Among People who Smoke Menthol Cigarettes Increases Ban Support",
+   "text": "Ban comprehensiveness and reach is associated with increases in perceived health risks of tobacco, and subsequent quit attempts. Increased quit attempts are associated with reduced menthol use, increased support for a ban, and increased ban comprehensiveness and reach.\n\nInitially, many menthol smokers may not fully understand why only menthol cigarettes, and not all cigarettes, are being banned [32, 34, 90]. Some participants in studies believed menthol cigarettes were just as harmful or even less harmful than non-menthol ones [32, 59, 74, 90]. However, as public health education campaigns accompany bans, or as individuals experience the ban's effects, their perceptions can shift [7, 34, 90]. For instance, some African American adult menthol smokers increasingly perceive menthol cigarettes as harmful due to their \"additives\" or \"strength,\" and also due to their awareness of local bans [7, 34, 82, 90]. This increased harm/risk perception of menthol cigarettes is significantly associated with a higher motivation to quit smoking among Black adults [82].",
+   "nodes": [
+    "Comprehensiveness and reach of the menthol ban",
+    "Retailer Compliance",
+    "Availability of menthol cigarettes",
+    "Menthol use",
+    "Support for flavor ban",
+    "Strength/funding of tobacco control programs",
+    "Tobacco Taxes",
+    "Retailers dropping tobacco licenses",
+    "Poor health outcomes",
+    "Availability of flavor-ambiguous menthol cigarettes",
+    "Availability of non-menthol tobacco products",
+    "Non-menthol smoking (cigarette/LCC)",
+    "Perceived health risks of tobacco",
+    "Intentions to Quit",
+    "Quit Attempts",
+    "Menthol cigarette users quitting altogether"
+   ],
+   "arrows": [
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Retailer Compliance",
+     "color": "same",
+     "line": "solid",
+     "score": "3",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Retailer Compliance",
+     "to": "Availability of menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Availability of menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-4",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Support for flavor ban",
+     "to": "Comprehensiveness and reach of the menthol ban",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Strength/funding of tobacco control programs",
+     "to": "Comprehensiveness and reach of the menthol ban",
+     "color": "same",
+     "line": "solid",
+     "score": "4",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Tobacco Taxes",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Tobacco Taxes",
+     "to": "Strength/funding of tobacco control programs",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Strength/funding of tobacco control programs",
+     "to": "Support for flavor ban",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Retailers dropping tobacco licenses",
+     "color": "same",
+     "line": "solid",
+     "score": "2",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Retailers dropping tobacco licenses",
+     "to": "Availability of menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Poor health outcomes",
+     "to": "Support for flavor ban",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Poor health outcomes",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Availability of flavor-ambiguous menthol cigarettes",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-0.5",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Retailers dropping tobacco licenses",
+     "to": "Availability of flavor-ambiguous menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Availability of flavor-ambiguous menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Availability of non-menthol tobacco products",
+     "color": "same",
+     "line": "solid",
+     "score": "2",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Availability of non-menthol tobacco products",
+     "to": "Non-menthol smoking (cigarette/LCC)",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Non-menthol smoking (cigarette/LCC)",
+     "to": "Menthol use",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Perceived health risks of tobacco",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Perceived health risks of tobacco",
+     "to": "Intentions to Quit",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Intentions to Quit",
+     "to": "Quit Attempts",
+     "color": "same",
+     "line": "solid",
+     "score": "5",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Quit Attempts",
+     "to": "Menthol cigarette users quitting altogether",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol cigarette users quitting altogether",
+     "to": "Menthol use",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "R1",
+    "B1",
+    "R2",
+    "B2",
+    "B3",
+    "R3",
+    "R4"
+   ],
+   "notes": "Narrative pane scrolls on slide 8 (long text); full text taken from DOM. Slide 9 arrow Perceived health risks -> Intentions to Quit has score 1 drawn near Intentions to Quit. Emphasis: arrows new on this slide are 'normal'; earlier ones appear lighter ('faded')."
+  },
+  {
+   "n": 10,
+   "kind": "slide",
+   "title": "Menthol Bans are Associated with Increased NRT Sales",
+   "text": "A key outcome of menthol cigarette sales restrictions is an increase in the sales of Nicotine Replacement Therapy (NRT) products. This suggests that when menthol cigarettes become less available, more individuals turn to cessation aids to help them quit smoking [4].\n\nMassachusetts implemented a statewide menthol cigarette sales restriction on June 1, 2020 [4]. A cohort study analyzing NRT product sales in Massachusetts compared to 25 other states found significant increases [4].\n\nFour-week NRT gum sales per 1000 adults who smoke cigarettes in Massachusetts increased by 643.11 pieces (or 12.9%) compared to comparison states after the policy's implementation [4]. When considering an \"anticipation period\" (January 1, 2020, to June 13, 2020) [4], the increase was even higher at 887.80 pieces [4].\n\nFour-week NRT lozenge sales per 1000 adults who smoke cigarettes in Massachusetts increased by 436.97 pieces (or 17.9%) compared to comparison states [4]. Similar to gum, sales were higher when the anticipation period was included [4].\n\nThese findings from Massachusetts suggest that a nationwide ban on menthol cigarettes in the US can increase NRT product use. There is need for interventions to strengthen cessation support for adults who smoke cigarettes and intend to quit [4].",
+   "nodes": [
+    "Comprehensiveness and reach of the menthol ban",
+    "Retailer Compliance",
+    "Availability of menthol cigarettes",
+    "Menthol use",
+    "Support for flavor ban",
+    "Strength/funding of tobacco control programs",
+    "Tobacco Taxes",
+    "Retailers dropping tobacco licenses",
+    "Poor health outcomes",
+    "Availability of flavor-ambiguous menthol cigarettes",
+    "Availability of non-menthol tobacco products",
+    "Non-menthol smoking (cigarette/LCC)",
+    "Perceived health risks of tobacco",
+    "Intentions to Quit",
+    "Quit Attempts",
+    "Menthol cigarette users quitting altogether",
+    "NRT Sales",
+    "Nicotine Dependence"
+   ],
+   "arrows": [
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Retailer Compliance",
+     "color": "same",
+     "line": "solid",
+     "score": "3",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Retailer Compliance",
+     "to": "Availability of menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Availability of menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-4",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Support for flavor ban",
+     "to": "Comprehensiveness and reach of the menthol ban",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Strength/funding of tobacco control programs",
+     "to": "Comprehensiveness and reach of the menthol ban",
+     "color": "same",
+     "line": "solid",
+     "score": "4",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Tobacco Taxes",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Tobacco Taxes",
+     "to": "Strength/funding of tobacco control programs",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Strength/funding of tobacco control programs",
+     "to": "Support for flavor ban",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Retailers dropping tobacco licenses",
+     "color": "same",
+     "line": "solid",
+     "score": "2",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Retailers dropping tobacco licenses",
+     "to": "Availability of menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Poor health outcomes",
+     "to": "Support for flavor ban",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Poor health outcomes",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Availability of flavor-ambiguous menthol cigarettes",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-0.5",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Retailers dropping tobacco licenses",
+     "to": "Availability of flavor-ambiguous menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Availability of flavor-ambiguous menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Availability of non-menthol tobacco products",
+     "color": "same",
+     "line": "solid",
+     "score": "2",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Availability of non-menthol tobacco products",
+     "to": "Non-menthol smoking (cigarette/LCC)",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Non-menthol smoking (cigarette/LCC)",
+     "to": "Menthol use",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "Perceived health risks of tobacco",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Perceived health risks of tobacco",
+     "to": "Intentions to Quit",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Intentions to Quit",
+     "to": "Quit Attempts",
+     "color": "same",
+     "line": "solid",
+     "score": "5",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Quit Attempts",
+     "to": "Menthol cigarette users quitting altogether",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Menthol cigarette users quitting altogether",
+     "to": "Menthol use",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "faded"
+    },
+    {
+     "from": "Comprehensiveness and reach of the menthol ban",
+     "to": "NRT Sales",
+     "color": "same",
+     "line": "solid",
+     "score": "7.5",
+     "emphasis": "normal"
+    },
+    {
+     "from": "NRT Sales",
+     "to": "Nicotine Dependence",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Nicotine Dependence",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "solid",
+     "score": "9.5",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "R1",
+    "B1",
+    "R2",
+    "B2",
+    "B3",
+    "R3",
+    "R4",
+    "R5"
+   ],
+   "notes": "Closing overlay follows (see slide 11). Nicotine Dependence -> Menthol use is a large solid arc looping around the left side. Emphasis: arrows new on this slide are 'normal'; earlier ones appear lighter ('faded')."
+  },
+  {
+   "n": 11,
+   "kind": "closing",
+   "title": "About the author",
+   "text": "Clayton Ulm\n\nClayton is a PhD student at UNC Chapel Hill studying Health Behavior.\n\nulm0000; Chapel Hill, NC; LinkedIn profile link\n\nShare this presentation (Twitter, Facebook, LinkedIn icons)\n\nEnjoy the presentation?\n\nCreate your own presentation (button)",
+   "nodes": [],
+   "arrows": [],
+   "loops": [],
+   "notes": "Overlay shown after the last slide; no links to other presentations. Text read from a half-scale screenshot, so small wording may differ slightly."
+  }
+ ],
+ "differences_from_earlier_capture": [
+  "Slide count matches: 10 narrative slides in both.",
+  "Titles and wording of all 10 slides match the earlier capture; only difference is typographic quotes (slide 4 and 9 use curly quotes in the page, straight quotes in the earlier file).",
+  "Earlier capture has no closing slide; the live presentation ends with an 'About the author' overlay (Clayton Ulm, Create your own presentation)."
+ ]
+}

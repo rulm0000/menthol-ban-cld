@@ -1,0 +1,497 @@
+{
+ "presentation": "Factors that influence retailer compliance",
+ "slide_count": 7,
+ "slides": [
+  {
+   "n": 1,
+   "kind": "slide",
+   "title": "Retailer Compliance Lowers Menthol Use",
+   "text": "When local flavor bans are implemented, including those on menthol cigarettes, retail availability of these products significantly decreases [104, 105, 112, 46, 117, 141, 87]. For instance, in California, menthol cigarette availability in jurisdictions with ordinances was 40.6% compared to 95.0% in matched areas without such policies, demonstrating a notable reduction [104]. Similarly, following policy implementation in Boston, flavored product availability in youth-accessible retailers dropped from 100% at baseline to just 14.4% [117]. In four Minnesota cities, includng Minneapolis and St. Paul, high compliance rates (ranging from 84% to 100%) led to a significant reduction in the availability of menthol tobacco in retail stores [112, 105]. San Francisco's comprehensive ban also showed strong results, with compliance reaching an average of 80% after an initial period of education and enforcement [87].",
+   "nodes": [
+    "Retailer Compliance",
+    "Availability of menthol cigarettes",
+    "Menthol use"
+   ],
+   "arrows": [
+    {
+     "from": "Retailer Compliance",
+     "to": "Availability of menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Availability of menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [],
+   "notes": ""
+  },
+  {
+   "n": 2,
+   "kind": "slide",
+   "title": "Menthol Ban Support Drives Retailer Compliance",
+   "text": "The relationship between public support for menthol bans and their compliance is nuanced [104], with research suggesting that decreasing menthol use under a ban is associated with increased ban support [104]. High levels of menthol ban support could trigger increased retailer compliance [2, 8, 9], which may lead to lower availability of menthol cigarettes and decreases in menthol use [104].\n\nThe relationship between decreasing menthol use and increased ban support is likely not immediate, but research suggests it can develop over time [4, 6]. For example, retailer support for flavor ordinances may develop gradually, similar to how acceptance and compliance improved after California's statewide smokefree bars law was enacted in 1998 [104, 4]. This suggests that as the policy becomes normalized and its effects are observed (including reduced use), support increases [4].\n\nPublic support for the menthol ban increases retailer compliance by motivating retailers to comply with the ordinance [104]. This forms a reinforcing loop whereby retailer compliance reinforces itself by increasing support for the policy over time (R1).",
+   "nodes": [
+    "Retailer Compliance",
+    "Availability of menthol cigarettes",
+    "Menthol use",
+    "Support for flavor ban"
+   ],
+   "arrows": [
+    {
+     "from": "Retailer Compliance",
+     "to": "Availability of menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Availability of menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Support for flavor ban",
+     "to": "Retailer Compliance",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-4",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "R1"
+   ],
+   "notes": ""
+  },
+  {
+   "n": 3,
+   "kind": "slide",
+   "title": "Menthol User Frustration Balances Retailer Compliance",
+   "text": "High retailer compliance with menthol cigarette bans can inadvertently increase consumer frustration, which, in turn, may pose challenges to sustained retailer compliance [104, 7, 34]. A potential consequence of this reduced availability is increased frustration among menthol cigarette users. Many menthol smokers express \"anger or dismay\" [69, 90] and report that they \"hate it\" because it makes menthol cigarettes \"harder to get\" and often \"costs more money\" [7]. Over 40% of menthol smokers in one study reported \"emotional reactions,\" such as being \"angry and/or missing their old brands.\" [69] This frustration stems from the inconvenience of having to travel to find menthol cigarettes [7, 34, 32] or the perception of higher costs at the limited number of stores where they might still be available [7, 34, 32, 69]. Some participants felt the ban was an \"overreach of government policy\" [7] or \"unfair\" [34, 32, 90]. In response, users may attempt to circumvent the ban. This includes traveling to neighboring states or jurisdictions without bans [7, 90], asking friends to purchase for them [34], stocking up on products [34], or seeking \"bootleg\" or illicit sources [34, 32]. Some even mentioned attempting to \"manipulate substances to make a menthol cigarette\" by adding menthol products to non-menthol cigarettes [7, 32].\n\nOverall, while retailer compliance can initially be high, the persistent demand and frustration among menthol users can create an environment where retailers are incentivized to be noncompliant, forming a balancing loop (B1).",
+   "nodes": [
+    "Retailer Compliance",
+    "Availability of menthol cigarettes",
+    "Menthol use",
+    "Support for flavor ban",
+    "Menthol cigarette user frustration about limited access to menthol"
+   ],
+   "arrows": [
+    {
+     "from": "Retailer Compliance",
+     "to": "Availability of menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Availability of menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Support for flavor ban",
+     "to": "Retailer Compliance",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-4",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol cigarette user frustration about limited access to menthol",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Availability of menthol cigarettes",
+     "to": "Menthol cigarette user frustration about limited access to menthol",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-1",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "R1",
+    "B1"
+   ],
+   "notes": ""
+  },
+  {
+   "n": 4,
+   "kind": "slide",
+   "title": "Retailer Compliance Lowers the Availability of Flavor-Ambiguous Products",
+   "text": "When retailers comply with flavor bans, there is a significant decrease in the availability of explicitly named flavored tobacco products [104, 112, 139, 141, 46, 105, 117, 87]. For example, in California, menthol cigarettes, cigarillos/cigar wraps with explicit flavor descriptors, and vaping products with explicit flavor descriptors were significantly less available in ordinance jurisdictions [104, 46].\n\nHowever, one of the primary barriers to retailer compliance is uncertainty about which products are flavored or in violation of the ordinance [104, 117, 58, 141]. This includes products with ambiguous flavor descriptors or \"concept\" flavor names (e.g., \"Jazz,\" \"Blue,\" \"Tropical Twist,\" \"TaTa,\" \"Purple\") that imply flavor without explicitly stating it [105, 112, 117]. Retailers may not recognize these products as flavored, even though chemical analysis often reveals high concentrations of flavor chemicals in them [104, 12, 13, 26, 42, 48, 50, 117, 126, 73, 133, 135, 138].",
+   "nodes": [
+    "Retailer Compliance",
+    "Availability of menthol cigarettes",
+    "Menthol use",
+    "Support for flavor ban",
+    "Menthol cigarette user frustration about limited access to menthol",
+    "Availability of flavor-ambiguous menthol cigarettes"
+   ],
+   "arrows": [
+    {
+     "from": "Retailer Compliance",
+     "to": "Availability of menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Availability of menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Support for flavor ban",
+     "to": "Retailer Compliance",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-4",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol cigarette user frustration about limited access to menthol",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Availability of menthol cigarettes",
+     "to": "Menthol cigarette user frustration about limited access to menthol",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Availability of flavor-ambiguous menthol cigarettes",
+     "to": "Retailer Compliance",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Availability of flavor-ambiguous menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "R1",
+    "B1"
+   ],
+   "notes": "Retailer Compliance has a red outline box on this slide."
+  },
+  {
+   "n": 5,
+   "kind": "slide",
+   "title": "Policy Enforcement Drives Retailer Compliance",
+   "text": "High public policy support may be a determinate of effectively enforced menthol bans [59, 98]. Policy enforcement facilitates retailer compliance with tobacco sales restrictions, leading to a reduction in the availability and advertising of restricted products [104, 112, 46, 117, 141, 87]. Effective enforcement involves a combination of clear policy definitions, retailer education, and consistent monitoring with penalties for violations [104, 106, 112, 117, 58, 141, 87]. When policy enforcement is high, retailer compliance increases, leading to reduced menthol use [104, 26, 112, 46, 117, 141, 82].",
+   "nodes": [
+    "Retailer Compliance",
+    "Availability of menthol cigarettes",
+    "Menthol use",
+    "Support for flavor ban",
+    "Menthol cigarette user frustration about limited access to menthol",
+    "Availability of flavor-ambiguous menthol cigarettes",
+    "Policy enforcement"
+   ],
+   "arrows": [
+    {
+     "from": "Retailer Compliance",
+     "to": "Availability of menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Availability of menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Support for flavor ban",
+     "to": "Retailer Compliance",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-4",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol cigarette user frustration about limited access to menthol",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Availability of menthol cigarettes",
+     "to": "Menthol cigarette user frustration about limited access to menthol",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Availability of flavor-ambiguous menthol cigarettes",
+     "to": "Retailer Compliance",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Availability of flavor-ambiguous menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Policy enforcement",
+     "to": "Retailer Compliance",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Support for flavor ban",
+     "to": "Policy enforcement",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "R1",
+    "B1",
+    "R2"
+   ],
+   "notes": "Support for flavor ban -> Retailer Compliance drawn darker/highlighted; earlier arrows look slightly lighter but I recorded them as normal. Dotted Support -> Policy enforcement arrowhead is at Policy enforcement."
+  },
+  {
+   "n": 6,
+   "kind": "slide",
+   "title": "",
+   "text": "Clear Guidance and Education\nWhen policies clearly define what constitutes a \"characterizing flavor\" and provide guidance lists, it aids both retailers and enforcement officers in compliance [104, 117, 58, 141]. For example, in Boston, educational visits and a flavored tobacco product guidance list were cited by retailers as the most helpful resources for compliance [117].\n\nProactive and consistent retailer education is essential for high compliance rates [105, 106, 112, 46, 141, 87]. In New York City, city agencies announced the new policy to licensed tobacco retailers via mail. Subsequent educational efforts reinforced the policy, especially when financial penalties increased [106]. The San Francisco Department of Public Health implemented a comprehensive outreach program that included mailing fact sheet posters, conducting listening sessions, and visiting retailers to educate them about the law. This period of retailer education, occurred before policy enforcement began [104, 46, 87].\n\nEnforcement\nOngoing, systematic monitoring and enforcement, such as routine inspections and compliance checks, are necessary for sustained compliance [106, 112, 87]. New York City's Department of Consumer Affairs conducted unannounced tobacco retailer inspections across the city to enforce various tobacco-related policies, including the flavor policy, leading to a low violation rate of 4.1% between November 2010 and February 2015 [106].\n\nIn San Francisco, compliance inspections began in December 2018, initially showing 17% compliance. After a grace period and with routine enforcement starting in April 2019, compliance increased to an average of 80% between January and December 2019. This success was attributed to a combination of merchant education and systematic enforcement [87, 135].\n\nAdditionally, substantial penalties for violating the policy incentivize compliance [106]. In New York City, violations resulted in license suspension and/or revocation in 36 cases between 2010 and 2015 [106]. Other cities, like Boston and Providence, implemented monetary fines that increased with cumulative violations and included the possibility of license suspension [117, 133].",
+   "nodes": [],
+   "arrows": [],
+   "loops": [],
+   "notes": "Text-only full-width slide, no map and no title heading; begins with subheading 'Clear Guidance and Education' and contains an 'Enforcement' subheading. Ends with BACK and NEXT controls."
+  },
+  {
+   "n": 7,
+   "kind": "slide",
+   "title": "Lost Tobacco Taxes Can Weaken Control Efforts",
+   "text": "Tobacco taxes fund both efforts to increase public policy support of menthol bans and enforcement of retailer compliance and, subsequently, reduce the availability and use of menthol and alternative tobacco products. This happens through a multi-step process that strengthens tobacco control efforts and limits the tobacco industry's ability to promote its products [4, 112, 46, 117, 133, 135].\n\nWhen governments impose higher taxes on tobacco products, such as California's Proposition 56 which increased the state tobacco excise tax by $2 per cigarette pack, it generates significant revenue [135]. This revenue can then be allocated to strengthen tobacco control programs. Increased funding allows these programs to implement and enforce more robust policies aimed at reducing tobacco use [112, 117, 133, 135]. For instance, a policy in Providence, Rhode Island, was able to support rigorous enforcement through a grant from the Centers for Disease Control and Prevention [133]. Similarly, increased excise taxes on electronic cigarettes and liquids with nicotine in California provided important tobacco control measures [135].\n\nAdditionally, well-funded tobacco control programs can develop and implement comprehensive strategies to enhance retailer compliance. This includes extensive retailer education, clear guidance on prohibited products, and consistent enforcement [112, 117, 133, 87].",
+   "nodes": [
+    "Retailer Compliance",
+    "Availability of menthol cigarettes",
+    "Menthol use",
+    "Support for flavor ban",
+    "Menthol cigarette user frustration about limited access to menthol",
+    "Availability of flavor-ambiguous menthol cigarettes",
+    "Policy enforcement",
+    "Tobacco Taxes",
+    "Strength/funding of tobacco control programs"
+   ],
+   "arrows": [
+    {
+     "from": "Retailer Compliance",
+     "to": "Availability of menthol cigarettes",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Availability of menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Support for flavor ban",
+     "to": "Retailer Compliance",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-4",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol cigarette user frustration about limited access to menthol",
+     "to": "Support for flavor ban",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-2",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Availability of menthol cigarettes",
+     "to": "Menthol cigarette user frustration about limited access to menthol",
+     "color": "opposite",
+     "line": "solid",
+     "score": "-1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Availability of flavor-ambiguous menthol cigarettes",
+     "to": "Retailer Compliance",
+     "color": "opposite",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Availability of flavor-ambiguous menthol cigarettes",
+     "to": "Menthol use",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Policy enforcement",
+     "to": "Retailer Compliance",
+     "color": "same",
+     "line": "solid",
+     "score": "1",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Support for flavor ban",
+     "to": "Policy enforcement",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Tobacco Taxes",
+     "to": "Strength/funding of tobacco control programs",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Strength/funding of tobacco control programs",
+     "to": "Policy enforcement",
+     "color": "same",
+     "line": "solid",
+     "score": "3",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Strength/funding of tobacco control programs",
+     "to": "Support for flavor ban",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    },
+    {
+     "from": "Menthol use",
+     "to": "Tobacco Taxes",
+     "color": "same",
+     "line": "dotted",
+     "score": "",
+     "emphasis": "normal"
+    }
+   ],
+   "loops": [
+    "R1",
+    "B1",
+    "R2",
+    "B2"
+   ],
+   "notes": "Last slide; Right arrow does not advance further and no closing slide appeared (only an info 'i' icon at the right edge, not opened). Directions of the dotted arrows Strength/funding -> Support for flavor ban and Menthol use -> Tobacco Taxes inferred from arrowheads in screenshot; long dotted curve on left runs from Menthol use up to Tobacco Taxes."
+  }
+ ],
+ "differences_from_earlier_capture": [
+  "Slide count matches: 7 narrative slides, no cover and no closing slide.",
+  "Titles and wording identical on all 7 slides, including the typo 'includng' (slide 1) and 'determinate' (slide 5).",
+  "Slide 2: live page uses curly apostrophe in California's; earlier capture used a straight one.",
+  "Slide 6: earlier capture titled it 'Slide 6' with BACK/NEXT sub-pages; live page shows one text-only slide with no heading and no map, containing both subsections."
+ ]
+}

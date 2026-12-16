@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menthol cigarette bans: causal loop diagrams and evidence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eff9ff; --navy:#13294b; --link:#007fae; --blue:#7bafd4; --ink:#151515; --text:#333;
+  --stroke:#dcebf3; --btn:#deeaf0; --card:#fff; --focus:#0a6ebd;
+  --same:#9b9dc9; --opp:#d68495; --null:#8a8f98;
+  --ind:#3e9b5e; --env:#2f9bc6; --str:#da5a4e;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,"Times New Roman",serif;color:var(--navy);font-weight:400;line-height:1.2;margin:0}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+a{color:var(--link)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:1600px;margin:0 auto;padding:16px 20px 40px}
+.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:6px 24px;margin-bottom:12px}
+.top>div{flex:1 1 420px;min-width:0}
+.top h1{font-size:clamp(1.45rem,2.2vw,2rem)}
+.top p{margin:.25rem 0 0;max-width:68ch;font-size:.95rem;line-height:1.5}
+.intro{margin:0 0 12px}
+.intro h2{font-size:clamp(1.1rem,1.5vw,1.35rem);margin:0 0 .2rem}
+.intro p{margin:0;font-size:.92rem;line-height:1.5;max-width:150ch}
+body.single .top,body.single .intro{display:none}
+.intro p.clamp{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.linkbtn{background:none;border:0;padding:0;margin-top:.1rem;color:#0b6fa4;text-decoration:underline;font:inherit;font-size:.88rem;cursor:pointer}
+td.ex .cite{display:block;margin-top:.45rem;font-size:.86em;line-height:1.45;opacity:.85}
+td.ex .cite b{font-weight:600}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0;flex:0 1 auto}
+.tabs button{border:1px solid var(--stroke);background:var(--card);color:var(--navy);padding:.45rem .85rem;border-radius:999px;line-height:1.3}
+.tabs button[aria-selected="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.stage{display:grid;grid-template-columns:minmax(300px,31%) minmax(0,1fr);gap:16px;align-items:stretch}
+.card{background:var(--card);border:1px solid var(--stroke);border-radius:10px}
+/* narrative: the card takes the height of the diagram card; text scrolls inside; nav is pinned at the bottom */
+.narr{position:relative;min-height:360px}
+.narr-in{position:absolute;inset:0;display:flex;flex-direction:column;padding:16px 18px 12px}
+.kicker{margin:0 0 .3rem;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:#5b6b7f;flex:none}
+.narr h2{font-size:clamp(1.2rem,1.7vw,1.55rem);margin-bottom:.45rem;flex:none}
+.narr .body{overflow:auto;padding-right:6px;flex:1 1 auto;min-height:0}
+.narr .body:focus-visible{outline-offset:-3px}
+.narr .body p{margin:.5rem 0}
+.narr .body h4{margin:1rem 0 .2rem;color:var(--navy);font-size:1rem}
+.narr .body ol{margin:.4rem 0 .6rem;padding-left:1.6rem}
+.narr .body li{margin:.25rem 0}
+.gen{margin:.8rem 0 .3rem;padding:.5rem .7rem;background:#f3f7fb;border-left:3px solid var(--blue);border-radius:4px;font-size:.93rem;color:#2b3a4d}
+.gen p{margin:.25rem 0!important}
+.cite{font-size:.85em;color:#4a5a6e}
+.nw{white-space:nowrap}
+.citen{border:0;background:none;color:var(--link);padding:0 .08em;margin:0;font-size:inherit;line-height:inherit;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:2px}
+.citen:hover{text-decoration-style:solid}
+.citen.on{background:#fff3c4;border-radius:3px;text-decoration-style:solid}
+.citen[aria-expanded="true"]{background:#e3f0fa;border-radius:3px}
+.loopref{border:0;background:#eef1f6;color:var(--navy);border-radius:4px;padding:0 .2em;font-weight:600;font-size:inherit;line-height:inherit}
+.loopref.on{background:#fff3c4}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--stroke);margin-top:8px;padding-top:10px;flex:none}
+.nav>button{border:1px solid var(--navy);background:var(--navy);color:#fff;border-radius:6px;padding:.4rem .95rem;min-width:5.2rem}
+.nav>button.ghost{background:#fff;color:var(--navy)}
+.nav>button[aria-disabled="true"]{opacity:.38;cursor:default}
+.dots{display:flex;gap:2px;flex-wrap:nowrap;justify-content:center;min-width:0}
+.dots button{width:22px;height:22px;border:0;background:none;padding:0;display:inline-flex;align-items:center;justify-content:center;border-radius:50%}
+.dots button::before{content:"";width:11px;height:11px;border-radius:50%;border:1.5px solid var(--navy);background:#fff;display:block}
+.dots button[aria-current="step"]::before{background:var(--navy)}
+.dots button:hover::before{background:#cfe0ee}
+.dots button[aria-current="step"]:hover::before{background:var(--navy)}
+.dots button:focus-visible{outline:3px solid var(--focus);outline-offset:0}
+.nav.compact .dots{display:none}
+.nav.compact .stepof{display:block}
+.stepof{display:none;font-size:.95rem;color:var(--navy);font-weight:600;white-space:nowrap}
+.map{padding:10px 12px 10px;position:relative;min-width:0}
+.maptools{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;justify-content:space-between;margin-bottom:4px}
+.maptools .hint{font-size:.85rem;color:#5b6b7f;margin:0;flex:1 1 260px}
+.maptools .btns{display:flex;gap:8px;flex:none}
+.tool{border:1px solid #b9cbd8;background:var(--btn);color:var(--navy);border-radius:6px;padding:.25rem .7rem;font-size:.9rem}
+.tool .ck{display:none;margin-right:.3em}
+.tool[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy);font-weight:600;box-shadow:inset 0 0 0 2px #fff,0 0 0 2px var(--navy)}
+.tool[aria-pressed="true"] .ck{display:inline}
+.tool[aria-disabled="true"]{background:#f4f6f8;color:#8a96a3;border-color:#dde3e8;border-style:dashed;cursor:not-allowed}
+.svgbox{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch}
+.swipe{margin:0 0 4px;font-size:.85rem;color:#5b6b7f}
+svg.cld{width:100%;height:auto;display:block}
+.edge{cursor:pointer;transition:opacity .25s}
+.edge:focus{outline:none}
+.edge .hit{stroke:transparent;stroke-width:46;fill:none}
+.edge .ring{fill:none;stroke:var(--focus);stroke-width:22;stroke-linecap:round;opacity:0}
+.edge:focus-visible{opacity:1}
+.edge:focus-visible .ring{opacity:.75}
+.edge.old{opacity:.45}
+.edge.dim{opacity:.16}
+.edge.off,.node.off,.badge.off,.score.off,.ptag.off{display:none}
+.edge.sel .line{filter:drop-shadow(0 0 5px rgba(19,41,75,.55))}
+.node text{paint-order:stroke;stroke:#fff;stroke-width:10px;stroke-linejoin:round;font-family:Arial,"Liberation Sans",Helvetica,sans-serif}
+.node.old{opacity:.9}
+.node.dim{opacity:.4}
+.score.old{opacity:.6}
+.score.dim{opacity:.3}
+.score text,.ptag text{paint-order:stroke;stroke:#fff;stroke-width:8px;stroke-linejoin:round;font-weight:700;fill:#2d2d2d;font-family:Arial,"Liberation Sans",Helvetica,sans-serif;pointer-events:none}
+.ptag text{fill:var(--navy);font-weight:700}
+.badge{cursor:pointer;transition:opacity .25s}
+.badge:focus{outline:none}
+.badge .ring{fill:none;stroke:var(--focus);stroke-width:7;opacity:0}
+.badge:focus-visible{opacity:1}
+.badge:focus-visible .ring{opacity:1}
+.badge.old{opacity:.45}
+.badge.dim{opacity:.25}
+.badge text{font-weight:700;fill:#141414;font-family:Arial,"Liberation Sans",Helvetica,sans-serif}
+.badge.sel circle.bg{fill:#fff3c4}
+.legend{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.8rem;line-height:1.5;color:#444;border-top:1px solid var(--stroke);padding-top:6px;margin-top:4px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{display:inline-block;width:30px;height:0;border-top:4px solid var(--same)}
+.sw.o{border-color:var(--opp)} .sw.d{border-top:4px dotted #6e70a0}
+.dot{width:11px;height:11px;border-radius:50%;display:inline-block}
+.evsum{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;margin-top:6px;padding:6px 10px;background:#f3f7fb;border-radius:6px;font-size:.9rem;color:#2b3a4d}
+.evsum button{border:0;background:none;color:var(--link);text-decoration:underline;padding:0;font-size:inherit}
+.evidence{margin-top:16px;padding:16px 18px}
+.evhead{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:end;justify-content:space-between}
+.evhead h3{font-size:1.3rem}
+.evhead h3:focus{outline:none}
+#evscope{margin:.2rem 0 0;color:#444;max-width:95ch}
+.evnote{margin:.6rem 0 0;font-size:.9rem;color:#4a5a6e;max-width:100ch}
+.evctl{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.evctl input{border:1px solid #b9cbd8;border-radius:6px;padding:.4rem .6rem;min-width:220px;font:inherit}
+.count{font-size:.9rem;color:#5b6b7f}
+.noev{font-size:.92rem;color:#444;margin:.5rem 0 0}
+.evempty{margin:.7rem 0 0;padding:.7rem .9rem;background:#f5f8fa;border:1px dashed #c9d6e0;border-radius:8px;color:#444}
+.tablewrap{overflow:auto;max-height:28rem;margin-top:10px;border:1px solid var(--stroke);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:.93rem}
+th,td{padding:.5rem .65rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--stroke)}
+th{position:sticky;top:0;background:#f5fbff;color:var(--navy);font-weight:600;white-space:nowrap;z-index:1}
+td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
+td.ids{min-width:4rem}
+td.art{white-space:nowrap}
+td.arrow{min-width:13rem}
+td.ex{min-width:20rem;max-width:60rem}
+.chip{display:inline-block;border-radius:999px;padding:0 .55em;font-size:.82rem;line-height:1.6;color:#1d1d1d;white-space:nowrap}
+.chip.S{background:#dcdcf0} .chip.O{background:#f3d3da} .chip.N{background:#e6e8eb}
+footer{margin-top:12px;font-size:.85rem;color:#5b6b7f}
+.pop{position:absolute;z-index:50;width:min(420px,calc(100vw - 16px));background:#fff;border:1px solid #b9cbd8;border-radius:8px;box-shadow:0 8px 28px rgba(19,41,75,.22);padding:12px 36px 12px 14px;font-size:.9rem;line-height:1.5;color:#222}
+.pop[hidden]{display:none}
+.pop .pt{margin:0 0 .2rem;font-weight:700;color:var(--navy)}
+.pop .pc{margin:0 0 .6rem;overflow-wrap:anywhere}
+.pop .pa{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.pop .pa button{border:1px solid var(--navy);background:var(--navy);color:#fff;border-radius:6px;padding:.25rem .65rem;font-size:.88rem}
+.pop .px{position:absolute;top:6px;right:6px;border:0;background:none;font-size:1.3rem;line-height:1;width:28px;height:28px;color:#445;border-radius:4px}
+.pop .pn{margin:.2rem 0 0;font-size:.85rem;color:#5b6b7f}
+@media (max-width:1100px){td.arrow{min-width:10rem} td.ex{min-width:16rem}}
+@media (max-width:900px){
+  .stage{grid-template-columns:1fr}
+  .narr{min-height:0}
+  .narr-in{position:static}
+  .narr .body{overflow:visible}
+}
+@media (max-width:760px){
+  svg.cld{min-width:720px}
+}
+@media (max-width:700px){
+  .wrap{padding:12px 12px 32px}
+  .dots{display:none}
+  .stepof{display:block}
+  .nav>button{min-height:44px;min-width:6rem}
+  .tabs button{min-height:40px}
+  .tool{min-height:40px}
+  .evctl input{min-width:0;width:100%}
+  .evctl{width:100%}
+  .tablewrap{max-height:none;overflow:visible;border:0}
+  table,tbody,tr,td{display:block;width:100%}
+  thead{display:none}
+  tr{border:1px solid var(--stroke);border-radius:8px;margin:0 0 10px;padding:6px 10px;background:#fff}
+  td{border:0;padding:.2rem 0;min-width:0!important;max-width:none!important;white-space:normal!important}
+  td::before{content:attr(data-label);display:block;font-size:.75rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#5b6b7f}
+}
+@media (prefers-reduced-motion:reduce){.edge,.badge{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap" id="wrap">
+  <header class="top">
+    <div>
+      <h1>Causes and effects of menthol cigarette bans</h1>
+      <p>Step through each causal loop diagram, or select any arrow or loop to see the coded evidence behind it.</p>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Diagrams" id="tabs"></nav>
+  </header>
+  <section class="intro" id="intro" aria-live="polite">
+    <h2 id="introh"></h2>
+    <p id="introp"></p>
+    <button type="button" id="intromore" class="linkbtn" aria-expanded="false" hidden>Show more</button>
+  </section>
+  <main>
+    <section class="stage" id="stage">
+      <article class="narr card" id="panel" role="tabpanel">
+        <div class="narr-in">
+          <p class="kicker" id="kicker"></p>
+          <h2 id="stitle"></h2>
+          <div class="body" id="sbody" tabindex="0" aria-label="Step text"></div>
+          <div class="nav">
+            <button class="ghost" id="back" type="button">Back</button>
+            <div class="dots" id="dots" role="group" aria-label="Steps"></div>
+            <span class="stepof" id="stepof"></span>
+            <button id="next" type="button">Next</button>
+          </div>
+        </div>
+      </article>
+      <div class="map card" id="mapcard">
+        <div class="maptools">
+          <p class="hint" id="hint"></p>
+          <div class="btns">
+            <button class="tool" id="full" type="button" aria-pressed="false"><span class="ck" aria-hidden="true">✓</span>Show full diagram</button>
+            <button class="tool" id="clear" type="button">Clear selection</button>
+          </div>
+        </div>
+        <p class="swipe" id="swipe" hidden>Scroll sideways to see the whole diagram.</p>
+        <div class="svgbox" id="svgbox"><div id="svgwrap"></div></div>
+        <div class="legend" aria-label="Legend">
+          <span><i class="sw"></i>Same (X up, Y up; or X down, Y down)</span>
+          <span><i class="sw o"></i>Opposite (X up, Y down; or X down, Y up)</span>
+          <span><i class="sw d"></i>No direct evidence</span>
+          <span><b>#</b> Polarity Consensus Score</span>
+          <span><i class="dot" style="background:var(--ind)"></i>Individual</span>
+          <span><i class="dot" style="background:var(--env)"></i>Environmental</span>
+          <span><i class="dot" style="background:var(--str)"></i>Structural</span>
+          <span><b>R</b> reinforcing loop, <b>B</b> balancing loop</span>
+        </div>
+        <div class="evsum" id="evsum"><span id="evsumt"></span><button type="button" id="viewtable">View table</button></div>
+      </div>
+    </section>
+    <section class="evidence card" id="evidence" aria-labelledby="evh">
+      <div class="evhead">
+        <div>
+          <h3 id="evh" tabindex="-1">Cited references</h3>
+          <p id="evscope"></p>
+        </div>
+        <div class="evctl">
+          <label for="q" class="count">Filter by keyword</label>
+          <input id="q" type="search" autocomplete="off">
+          <span class="count" id="count" aria-live="polite"></span>
+        </div>
+      </div>
+      <p class="evnote">The table lists the coded excerpts linked to the arrows shown. The text may cite further studies; select a study number to see its reference.</p>
+      <p class="noev" id="noev"></p>
+      <p class="evempty" id="evempty" hidden></p>
+      <div class="tablewrap" id="tablewrap" tabindex="0" aria-label="Evidence table">
+        <table>
+          <thead><tr><th>Ref</th><th>ID</th><th>Cause → Effect</th><th>Finding</th><th>Excerpt</th><th>Article</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <footer>Ref is the study number used in the text. ID is the LinkID in the paper's S1 Dataset; an excerpt coded to several variable pairs on the same arrow is shown once, with all its IDs. Finding is the direction of the coded result relative to the arrow as drawn.</footer>
+    </section>
+  </main>
+  <p class="sr" id="status" aria-live="polite"></p>
+</div>
+<div class="pop" id="pop" role="dialog" aria-label="Study reference" hidden>
+  <p class="pt" id="popt"></p>
+  <p class="pc" id="popc"></p>
+  <div class="pa"><a id="popa" target="_blank" rel="noopener">See article</a><button type="button" id="popb">Show this study's excerpts</button></div>
+  <p class="pn" id="popn"></p>
+  <button type="button" class="px" id="popx" aria-label="Close">×</button>
+</div>
+<script id="cld-data" type="application/json">__DATA__</script>
+<script>
+(function(){
+"use strict";
+var DATA=JSON.parse(document.getElementById('cld-data').textContent);
+var COLOR={S:'rgb(155,157,201)',O:'rgb(214,132,149)',Sd:'rgb(160,161,201)',Od:'rgb(214,150,163)',N:'rgb(110,112,160)'};
+var DOM={ind:'#3e9b5e',env:'#2f9bc6',str:'#da5a4e'};
+var NS='http://www.w3.org/2000/svg';
+var EMBED=false;try{EMBED=window.self!==window.top;}catch(e){EMBED=true;}
+var SINGLE=null;(function(){var m=/[?&]diagram=([a-z-]+)/i.exec(location.search||'');if(m&&DATA.figures[m[1].toLowerCase()]){SINGLE=m[1].toLowerCase();document.body.classList.add('single');}})();
+if(EMBED){document.documentElement.className+=' embedded';}
+var st={key:DATA.order[0],i:0,full:false,sel:null}; // sel: {type:'edge'|'loop'|'study', ids:[edge ids], label, ref}
+var POP=null;
+function $(id){return document.getElementById(id);}
+function el(tag,attrs,parent){var e=document.createElementNS(NS,tag);for(var k in attrs){e.setAttribute(k,attrs[k]);}if(parent){parent.appendChild(e);}return e;}
+function h(tag,cls,text){var e=document.createElement(tag);if(cls){e.className=cls;}if(text!==undefined){e.textContent=text;}return e;}
+function bez(p,t){var u=1-t;return [u*u*u*p[0][0]+3*u*u*t*p[1][0]+3*u*t*t*p[2][0]+t*t*t*p[3][0],u*u*u*p[0][1]+3*u*u*t*p[1][1]+3*u*t*t*p[2][1]+t*t*t*p[3][1]];}
+function lerp(a,b,t){return [a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t];}
+function split(p,t){var a=lerp(p[0],p[1],t),b=lerp(p[1],p[2],t),c=lerp(p[2],p[3],t),d=lerp(a,b,t),e=lerp(b,c,t),f=lerp(d,e,t);return [p[0],a,d,f];}
+function head(p){var L=32,H=15,tip=p[3],t=1,base=tip;for(var i=0;i<=400;i++){t=1-i/400;base=bez(p,t);if(Math.hypot(base[0]-tip[0],base[1]-tip[1])>=L){break;}}
+  var dx=tip[0]-base[0],dy=tip[1]-base[1],n=Math.hypot(dx,dy)||1;dx/=n;dy/=n;var nx=-dy,ny=dx;
+  return {t:t,pts:[tip,[base[0]+nx*H,base[1]+ny*H],[base[0]-nx*H,base[1]-ny*H]]};}
+function fig(){return DATA.figures[st.key];}
+function slides(){return DATA.slides[st.key];}
+function slide(){return slides()[st.i];}
+function nodeName(id){var n=fig().nodes.filter(function(x){return x.id===id;})[0];return n?n.name:id;}
+function edgeLabel(e){return nodeName(e.f)+' → '+nodeName(e.t);}
+function edgeById(id){return fig().edges.filter(function(e){return e.id===id;})[0];}
+function loopById(id){return fig().loops.filter(function(l){return l.id===id;})[0];}
+function polWord(e){return e.cls.charAt(0)==='S'?'Same':e.cls.charAt(0)==='O'?'Opposite':null;}
+function fmtScore(s){if(s===null||s===undefined||s===''){return null;}var t=String(s).trim();if(t.charAt(0)==='-'){return '−'+t.slice(1);}if(parseFloat(t)>0){return '+'+t;}return t;}
+function edgeDesc(e){var p=polWord(e),sc=fmtScore(e.score),dotted=/d$/.test(e.cls)||e.cls==='N';
+  return edgeLabel(e)+(p?', '+p+' direction':'')+(sc!==null?', score '+sc:'')+(dotted?', no direct evidence (dotted)':'');}
+function plural(n,a,b){return n+' '+(n===1?a:b);}
+function prefersReduced(){return window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;}
+
+/* ---------- tabs ---------- */
+function buildTabs(){var t=$('tabs');t.innerHTML='';DATA.order.forEach(function(k){var b=h('button',null,DATA.figures[k].short);b.type='button';b.id='tab-'+k;b.setAttribute('role','tab');b.setAttribute('aria-controls','panel');
+    b.addEventListener('click',function(){if(k!==st.key){setTab(k,0,true);}});
+    b.addEventListener('keydown',function(ev){var o=DATA.order,i=o.indexOf(k),n=-1;
+      if(ev.key==='ArrowRight'){n=(i+1)%o.length;}else if(ev.key==='ArrowLeft'){n=(i-1+o.length)%o.length;}else if(ev.key==='Home'){n=0;}else if(ev.key==='End'){n=o.length-1;}
+      if(n>=0){ev.preventDefault();setTab(o[n],0,true);$('tab-'+o[n]).focus();}});
+    t.appendChild(b);});}
+function updateTabs(){DATA.order.forEach(function(k){var b=$('tab-'+k);b.setAttribute('aria-selected',k===st.key?'true':'false');b.tabIndex=k===st.key?0:-1;});$('panel').setAttribute('aria-labelledby','tab-'+st.key);var F=DATA.figures[st.key];$('introh').textContent=F.title||'';$('introp').textContent=F.desc||'';$('intro').hidden=!(F.title||F.desc);}
+
+/* ---------- diagram ---------- */
+var G={};
+function buildSvg(){var F=fig(),wrap=$('svgwrap');wrap.innerHTML='';G={edges:{},nodes:{},scores:{},badges:{},tags:{}};
+  var svg=el('svg',{viewBox:'0 0 '+F.w+' '+F.h,'class':'cld',role:'group','aria-label':F.title+' (causal loop diagram)'});
+  if(F.icon&&F.icon.png){var b=F.icon.box;el('image',{href:'data:image/png;base64,'+F.icon.png,x:b[0],y:b[1],width:b[2]-b[0],height:b[3]-b[1],'aria-hidden':'true'},svg);}
+  var order=F.edges.slice().sort(function(a,b){var da=/d$|^N/.test(a.cls)?0:1,db=/d$|^N/.test(b.cls)?0:1;return da-db;});
+  order.forEach(function(e){var g=el('g',{'class':'edge',tabindex:'0',role:'button','aria-label':edgeDesc(e)},svg);
+    var hd=head(e.bez),seg=split(e.bez,Math.min(1,hd.t+0.25*(1-hd.t))),col=COLOR[e.cls]||COLOR.S;
+    var d='M'+seg[0][0]+' '+seg[0][1]+' C'+seg[1][0]+' '+seg[1][1]+' '+seg[2][0]+' '+seg[2][1]+' '+seg[3][0]+' '+seg[3][1];
+    var full='M'+e.bez[0][0]+' '+e.bez[0][1]+' C'+e.bez[1][0]+' '+e.bez[1][1]+' '+e.bez[2][0]+' '+e.bez[2][1]+' '+e.bez[3][0]+' '+e.bez[3][1];
+    el('path',{d:full,'class':'hit'},g);
+    el('path',{d:d,'class':'ring'},g);
+    var dotted=(e.cls==='Sd'||e.cls==='Od'||e.cls==='N');
+    var a={d:d,'class':'line',fill:'none',stroke:col,'stroke-width':10};if(dotted){a['stroke-dasharray']='4 4.5';}
+    el('path',a,g);
+    el('polygon',{points:hd.pts.map(function(p){return p[0].toFixed(1)+','+p[1].toFixed(1);}).join(' '),fill:col},g);
+    var title=el('title',{},g);title.textContent=edgeDesc(e);
+    g.addEventListener('click',function(ev){pickEdge(e.id,ev.shiftKey);});
+    g.addEventListener('mousedown',function(ev){if(ev.shiftKey){ev.preventDefault();}});
+    g.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();pickEdge(e.id,ev.shiftKey);}});
+    G.edges[e.id]=g;});
+  var s=F.scale||1;
+  F.nodes.forEach(function(n){var g=el('g',{'class':'node'},svg),px=(n.bold?46:35)*s,lh=px*1.08,y0=n.xy[1]-lh*n.lines.length/2;
+    n.lines.forEach(function(line,i){var t=el('text',{x:n.xy[0],y:(y0+i*lh+lh*0.78).toFixed(1),'text-anchor':'middle','font-size':px.toFixed(1),fill:DOM[n.dom],'font-weight':(n.bold||n.bold2)?700:400},g);t.textContent=line;});
+    G.nodes[n.id]=g;});
+  F.edges.forEach(function(e){var lo=e.lo||[0,0],fs=33*s,txt,x,y;
+    if(e.score!==null&&e.lab){x=e.lab[0]+lo[0];y=e.lab[1]+lo[1]+fs*0.36;var g=el('g',{'class':'score','aria-hidden':'true'},svg);var t=el('text',{x:x,y:y,'text-anchor':'middle','font-size':fs.toFixed(1)},g);txt=String(e.score).replace('-','−');t.textContent=txt;G.scores[e.id]=g;
+      x=x+txt.length*fs*0.3+8*s;}
+    else{var m=bez(e.bez,0.5);x=m[0]+14*s;y=m[1]+fs*0.36;}
+    var p=polWord(e);if(!p){return;}
+    var tg=el('g',{'class':'ptag off','aria-hidden':'true'},svg);var tt=el('text',{x:x,y:y,'text-anchor':'start','font-size':(26*s).toFixed(1)},tg);tt.textContent=p;G.tags[e.id]=tg;});
+  F.badges.forEach(function(b){var r=30*s,g=el('g',{'class':'badge',tabindex:'0',role:'button'},svg);
+    var lp=loopById(b.id);g.setAttribute('aria-label','Loop '+b.id+(lp&&lp.story?': '+lp.story:''));
+    el('circle',{cx:b.xy[0],cy:b.xy[1],r:r+16,fill:'transparent','class':'hitb'},g);
+    el('circle',{cx:b.xy[0],cy:b.xy[1],r:r+9,'class':'ring'},g);
+    el('circle',{cx:b.xy[0],cy:b.xy[1],r:r-2,fill:'#fff','class':'bg'},g);
+    var a0=-35*Math.PI/180,a1=280*Math.PI/180;
+    el('path',{d:'M'+(b.xy[0]+r*Math.cos(a0))+' '+(b.xy[1]+r*Math.sin(a0))+' A'+r+' '+r+' 0 1 1 '+(b.xy[0]+r*Math.cos(a1))+' '+(b.xy[1]+r*Math.sin(a1)),fill:'none',stroke:'#1a1a1a','stroke-width':3},g);
+    var ang=-80*Math.PI/180,px=b.xy[0]+r*Math.cos(ang),py=b.xy[1]+r*Math.sin(ang);
+    el('polygon',{points:(px+2)+','+(py-8)+' '+(px+13)+','+py+' '+(px+1)+','+(py+9),fill:'#1a1a1a'},g);
+    var fs=(b.id.length<=2?30:25)*s;var t=el('text',{x:b.xy[0],y:b.xy[1]+fs*0.36+1,'text-anchor':'middle','font-size':fs.toFixed(1)},g);t.textContent=b.id;
+    var tt=el('title',{},g);tt.textContent='Loop '+b.id+(lp&&lp.story?': '+lp.story:'');
+    g.addEventListener('click',function(){pickLoop(b.id);});
+    g.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();pickLoop(b.id);}});
+    G.badges[b.id]=g;});
+  wrap.appendChild(svg);}
+
+/* ---------- selection ---------- */
+function pickEdge(id,add){closePop(false);
+  if(add&&st.sel&&st.sel.type==='edge'){var i=st.sel.ids.indexOf(id);if(i>=0){st.sel.ids.splice(i,1);}else{st.sel.ids.push(id);}if(!st.sel.ids.length){st.sel=null;}}
+  else if(st.sel&&st.sel.type==='edge'&&st.sel.ids.length===1&&st.sel.ids[0]===id){st.sel=null;}
+  else{st.sel={type:'edge',ids:[id]};}
+  renderSel();}
+function pickLoop(id){var lp=loopById(id);if(!lp){return;}closePop(false);
+  if(st.sel&&st.sel.type==='loop'&&st.sel.label===id){st.sel=null;}else{st.sel={type:'loop',ids:lp.edges.slice(),label:id,story:lp.story};}renderSel();}
+function pickStudy(ref){if(st.sel&&st.sel.type==='study'&&st.sel.ref===ref){st.sel=null;}else{st.sel={type:'study',ref:ref,ids:[]};}renderSel();}
+
+function noText(S){return !S.paras.length;}
+/* show: arrows drawn; fresh: arrows drawn at full strength; fade: whether the others are faded */
+function visibleSet(){var S=slide(),all=fig().edges.map(function(e){return e.id;});
+  if(st.full){return {show:all,fresh:all,fade:false,scope:all,scopeKind:'full'};}
+  if(!S.edges.length){return {show:S.show,fresh:S.show,fade:false,scope:S.show,scopeKind:'sofar'};}
+  if(noText(S)){return {show:S.show,fresh:S.show,fade:false,scope:S.edges,scopeKind:'step'};}
+  return {show:S.show,fresh:S.edges,fade:true,scope:S.edges,scopeKind:'step'};}
+
+/* evidence rows for a list of arrows; identical consecutive excerpts (same arrow, study, text and finding) are merged */
+function evRows(ids,ref){var out=[];ids.forEach(function(id){var e=edgeById(id);if(!e){return;}
+  (DATA.evidence[st.key+'|'+id]||[]).forEach(function(r){if(ref!==undefined&&r.ref!==ref){return;}var p=out[out.length-1];
+    if(p&&p.e.id===id&&p.ref===r.ref&&p.x===r.x&&p.f===r.f){p.ids.push(r.id);}else{out.push({e:e,ref:r.ref,x:r.x,f:r.f,ids:[r.id]});}});});return out;}
+function studyRowsShown(ref){return evRows(visibleSet().show,ref);}
+
+function scopeRows(){var vis=visibleSet(),ids,desc,rows,none=[];
+  if(st.sel&&st.sel.type==='study'){ids=vis.show;rows=evRows(ids,st.sel.ref);var d=DATA.docs[st.sel.ref];
+    desc='Study '+st.sel.ref+', excerpts on the arrows shown'+(d?': '+d.cite:'');}
+  else{ids=st.sel?st.sel.ids:vis.scope;rows=evRows(ids);
+    ids.forEach(function(id){var e=edgeById(id);if(e&&!(DATA.evidence[st.key+'|'+id]||[]).length){none.push(edgeLabel(e));}});
+    if(st.sel&&st.sel.type==='loop'){desc='Loop '+st.sel.label+(st.sel.story?': '+st.sel.story:'');}
+    else if(st.sel){desc=st.sel.ids.length===1?'Selected arrow: '+edgeLabel(edgeById(st.sel.ids[0])):st.sel.ids.length+' selected arrows';}
+    else if(vis.scopeKind==='full'){desc='All arrows in this diagram ('+ids.length+' arrows, full diagram view)';}
+    else if(vis.scopeKind==='sofar'){desc='Arrows shown so far (this step adds no new arrows)';}
+    else{desc='Arrows introduced on this step';}}
+  return {rows:rows,none:none,desc:desc,ids:ids,kind:st.sel?st.sel.type:vis.scopeKind};}
+
+function finding(f){return f==='S'?'Same':f==='O'?'Opposite':'Null';}
+function td(cls,label,text){var c=h('td',cls,text);c.setAttribute('data-label',label);return c;}
+function renderTable(){var sc=scopeRows(),q=$('q').value.trim().toLowerCase(),tb=$('rows');tb.innerHTML='';var shown=0;
+  sc.rows.forEach(function(x){var doc=DATA.docs[x.ref]||{},lab=edgeLabel(x.e);
+    if(q&&(lab+' '+x.x+' '+(doc.cite||'')+' '+x.ref+' '+x.ids.join(' ')+' '+finding(x.f)).toLowerCase().indexOf(q)<0){return;}
+    shown++;var tr=h('tr');
+    tr.appendChild(td('num','Ref',String(x.ref)));tr.appendChild(td('num ids','ID'+(x.ids.length>1?'s':''),x.ids.join(', ')));tr.appendChild(td('arrow','Cause → Effect',lab));
+    var f=td(null,'Finding');f.appendChild(h('span','chip '+x.f,finding(x.f)));tr.appendChild(f);
+    var ex=td('ex','Excerpt',x.x);if(doc.cite){var ci=h('span','cite');ci.appendChild(h('b',null,'Citation: '));ci.appendChild(document.createTextNode(doc.cite));ex.appendChild(ci);}tr.appendChild(ex);
+    var a=td('art','Article');if(doc.doi){var l=h('a',null,'See article');l.href=doc.doi;l.target='_blank';l.rel='noopener';l.title=doc.cite||'';a.appendChild(l);}tr.appendChild(a);
+    tb.appendChild(tr);});
+  var msg='';
+  if(!sc.rows.length){msg=sc.kind==='study'?'This study has no coded excerpts on the arrows shown.':'No coded excerpts are linked to '+(sc.ids.length===1?'this arrow.':'these arrows.');}
+  else if(!shown){msg='No excerpts match the keyword "'+$('q').value.trim()+'".';}
+  $('evempty').textContent=msg;$('evempty').hidden=!msg;$('tablewrap').hidden=!!msg;
+  $('count').textContent='Showing '+shown+' of '+plural(sc.rows.length,'excerpt','excerpts');
+  $('evscope').textContent=sc.desc;
+  $('noev').textContent=sc.none.length?('No direct coded evidence (added by the research team): '+sc.none.join('; ')+'.'):'';
+  return sc;}
+
+function renderSummary(sc){var n=sc.rows.length,studies={};sc.rows.forEach(function(x){studies[x.ref]=1;});var ns=Object.keys(studies).length,lead;
+  if(sc.kind==='study'){lead='Evidence from study '+st.sel.ref+' on the arrows shown';}
+  else if(sc.kind==='loop'){lead='Evidence for loop '+st.sel.label;}
+  else if(sc.kind==='edge'){lead='Evidence for the selected '+(st.sel.ids.length===1?'arrow':'arrows');}
+  else if(sc.kind==='full'){lead='Evidence for all arrows in this diagram';}
+  else if(sc.kind==='sofar'){lead='Evidence for the arrows shown so far';}
+  else{lead='Evidence for this step';}
+  $('evsumt').textContent=lead+': '+(n?plural(n,'excerpt','excerpts')+' from '+plural(ns,'study','studies')+'.':'no coded excerpts.');}
+
+function renderSel(){var F=fig(),S=slide(),vis=visibleSet(),sc=renderTable(),show={},fresh={},selIds={},hasSel=!!st.sel;
+  renderSummary(sc);
+  vis.show.forEach(function(id){show[id]=1;});vis.fresh.forEach(function(id){fresh[id]=1;});
+  if(hasSel){if(st.sel.type==='study'){sc.rows.forEach(function(x){selIds[x.e.id]=1;});}else{st.sel.ids.forEach(function(id){selIds[id]=1;show[id]=1;});}}
+  var nodeOn={},nodeHot={};
+  F.edges.forEach(function(e){var g=G.edges[e.id],on=!!show[e.id],cls='edge',state='';
+    if(!on){state=' off';}else if(hasSel){state=selIds[e.id]?' sel':' dim';}else if(vis.fade&&!fresh[e.id]){state=' old';}
+    g.setAttribute('class',cls+state);
+    g.setAttribute('aria-pressed',state===' sel'?'true':'false');
+    if(on){nodeOn[e.f]=1;nodeOn[e.t]=1;if(hasSel?selIds[e.id]:(!vis.fade||fresh[e.id])){nodeHot[e.f]=1;nodeHot[e.t]=1;}}
+    if(G.scores[e.id]){G.scores[e.id].setAttribute('class','score'+(state===' sel'?'':state));}
+    if(G.tags[e.id]){G.tags[e.id].setAttribute('class','ptag'+(hasSel&&st.sel.type==='edge'&&selIds[e.id]&&on?'':' off'));}});
+  F.nodes.forEach(function(n){G.nodes[n.id].setAttribute('class','node'+(nodeOn[n.id]?(nodeHot[n.id]?'':(hasSel?' dim':' old')):' off'));});
+  F.loops.forEach(function(l){var g=G.badges[l.id];if(!g){return;}var on=l.edges.every(function(id){return show[id];}),cls='badge';
+    if(!on){cls+=' off';}
+    else if(hasSel){if(st.sel.type==='loop'){cls+=st.sel.label===l.id?' sel':' dim';}else if(!l.edges.some(function(id){return selIds[id];})){cls+=' dim';}}
+    else if(vis.fade&&!l.edges.some(function(id){return fresh[id];})){cls+=' old';}
+    g.setAttribute('class',cls);g.setAttribute('aria-pressed',/ sel/.test(cls)?'true':'false');});
+  var hint;
+  if(st.full){hint='Showing the full diagram at full strength. Select "Show full diagram" again to return to the step view.';}
+  else if(!S.edges.length){hint='This step adds no new arrows. The diagram shows the arrows covered so far.';}
+  else{hint='Select an arrow or a loop label to see its evidence. Shift-select adds arrows.';}
+  $('hint').textContent=hint;
+  $('full').setAttribute('aria-pressed',st.full?'true':'false');
+  $('clear').setAttribute('aria-disabled',st.sel?'false':'true');
+  // text state (no re-render of the narrative)
+  Array.prototype.forEach.call($('sbody').querySelectorAll('.citen'),function(b){var on=!!(st.sel&&st.sel.type==='study'&&st.sel.ref===+b.getAttribute('data-ref'));b.classList.toggle('on',on);});
+  Array.prototype.forEach.call($('sbody').querySelectorAll('.loopref'),function(b){var on=!!(st.sel&&st.sel.type==='loop'&&st.sel.label===b.getAttribute('data-loop'));b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false');});
+  layout();}
+
+/* ---------- narrative ---------- */
+function loopRefButton(id){var b=h('button','loopref',id);b.type='button';b.setAttribute('data-loop',id);b.setAttribute('aria-pressed','false');b.setAttribute('aria-label','Loop '+id+': show its arrows');b.addEventListener('click',function(){pickLoop(id);});return b;}
+function citeButton(d,ref){var b=h('button','citen',d);b.type='button';b.setAttribute('data-ref',String(ref));b.setAttribute('aria-haspopup','dialog');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Study '+d+': show reference');
+  b.addEventListener('click',function(ev){ev.stopPropagation();if(POP&&POP.anchor===b){closePop(true);}else{openPop(b,ref);}});return b;}
+function numNode(d){var ref=parseInt(d,10);return DATA.docs[ref]?citeButton(d,ref):document.createTextNode(d);}
+function richText(parent,t,loopIds){var re=/\[(\d+(?:\s*,\s*\d+)*)\]|\b([RB]\d{1,2})\b/g,last=0,m;
+  while((m=re.exec(t))){if(m.index>last){parent.appendChild(document.createTextNode(t.slice(last,m.index)));}
+    var end=m.index+m[0].length;
+    if(m[1]){var nums=m[1].split(/\s*,\s*/),punct=(/^[.,;:)]+/.exec(t.slice(end))||[''])[0];end+=punct.length;
+      var span=h('span','cite');
+      // each number is kept together with its bracket or comma; lines may break only at the spaces between numbers
+      nums.forEach(function(d,i){var w=h('span','nw');if(i===0){w.appendChild(document.createTextNode('['));}w.appendChild(numNode(d));
+        w.appendChild(document.createTextNode(i===nums.length-1?']'+punct:','));if(i){span.appendChild(document.createTextNode(' '));}span.appendChild(w);});
+      parent.appendChild(span);}
+    else if(loopIds.indexOf(m[2])>=0){parent.appendChild(loopRefButton(m[2]));}
+    else{parent.appendChild(document.createTextNode(m[0]));}
+    last=end;re.lastIndex=end;}
+  if(last<t.length){parent.appendChild(document.createTextNode(t.slice(last)));}}
+function stepParas(S){var paras=S.paras.slice(),title=S.title||'';if(!title&&paras.length&&paras[0].h){title=paras[0].t;paras=paras.slice(1);}return {title:title,paras:paras};}
+function renderText(S,paras){var body=$('sbody'),F=fig(),loopIds=F.loops.map(function(l){return l.id;}),ol=null;body.innerHTML='';
+  paras.forEach(function(p){
+    if(p.li){if(!ol){ol=h('ol');body.appendChild(ol);}var li=h('li');richText(li,p.t,loopIds);ol.appendChild(li);return;}
+    ol=null;
+    if(p.h){body.appendChild(h('h4',null,p.t));return;}
+    var para=h('p');richText(para,p.t,loopIds);body.appendChild(para);});
+  // generated notes (interface text built from the data)
+  var notes=[],SL=slides(),prev=st.i?SL[st.i-1].show:[],alltext=S.paras.map(function(p){return p.t;}).join(' ');
+  if(noText(S)){if(S.edges.length){notes.push({t:'This step adds: '+S.edges.map(function(id){var e=edgeById(id),sc=fmtScore(e.score);return edgeLabel(e)+' ('+(sc!==null?'score '+sc:'no direct evidence')+')';}).join('; ')+'.'});}
+    else{notes.push({t:'This step adds no new arrows.'});}}
+  F.loops.forEach(function(l){var now=l.edges.every(function(id){return S.show.indexOf(id)>=0;}),before=st.i>0&&l.edges.every(function(id){return prev.indexOf(id)>=0;});
+    if(now&&!before&&!new RegExp('\\b'+l.id+'\\b').test(alltext)){notes.push({loop:l.id,t:' is now complete'+(l.story?': '+l.story.replace(/\s+$/,''):'.')});}});
+  if(st.i===SL.length-1){notes.push({t:'This is the last step: the diagram is now complete.'});}
+  if(notes.length){var box=h('div','gen');notes.forEach(function(n){var p=h('p');if(n.loop){p.appendChild(document.createTextNode('Loop '));p.appendChild(loopRefButton(n.loop));p.appendChild(document.createTextNode(n.t+(/[.!?]$/.test(n.t)?'':'.')));}else{p.textContent=n.t;}box.appendChild(p);});body.appendChild(box);}
+  body.scrollTop=0;}
+
+function buildDots(){var dots=$('dots');dots.innerHTML='';slides().forEach(function(s,i){var b=h('button');b.type='button';var tt=stepParas(s).title;b.title='Step '+(i+1)+(tt?': '+tt:'');b.setAttribute('aria-label',b.title);
+  b.addEventListener('click',function(){if(i!==st.i){setStep(i,true);}});dots.appendChild(b);});}
+function setNavDisabled(b,dis){b.setAttribute('aria-disabled',dis?'true':'false');}
+function renderStep(){var F=fig(),SL=slides(),S=slide(),sp=stepParas(S);
+  closePop(false);
+  $('kicker').textContent=F.short+' · step '+(st.i+1)+' of '+SL.length;
+  $('stitle').textContent=sp.title;$('stitle').hidden=!sp.title;
+  renderText(S,sp.paras);
+  setNavDisabled($('back'),st.i===0);setNavDisabled($('next'),st.i===SL.length-1);
+  $('stepof').textContent='Step '+(st.i+1)+' of '+SL.length;
+  Array.prototype.forEach.call($('dots').children,function(b,i){if(i===st.i){b.setAttribute('aria-current','step');}else{b.removeAttribute('aria-current');}});
+  $('q').value='';
+  $('status').textContent=F.short+', step '+(st.i+1)+' of '+SL.length+(sp.title?': '+sp.title:'');
+  document.title=F.short+', step '+(st.i+1)+': menthol cigarette ban causal loop diagrams';
+  renderSel();}
+
+/* ---------- navigation and history ---------- */
+function hashFor(){return '#'+st.key+'/'+(st.i+1);}
+function syncUrl(push){var hh=hashFor();if(location.hash===hh){return;}try{if(push){history.pushState(null,'',hh);}else{history.replaceState(null,'',hh);}}catch(e){}}
+function parseHash(hs){var s=hs||'';try{s=decodeURIComponent(s);}catch(e){}
+  s=s.replace(/^#/,'').trim().toLowerCase().replace(/\/+$/,'');
+  var m=/^([a-z-]+)(?:\/(-?\d+))?$/.exec(s);if(!m||!DATA.figures[m[1]]){return null;}if(SINGLE&&m[1]!==SINGLE){return null;}
+  var n=m[2]!==undefined?parseInt(m[2],10):1,L=DATA.slides[m[1]].length;n=Math.min(Math.max(n,1),L);return {key:m[1],i:n-1};}
+function setTab(k,i,push){st.key=k;st.i=i||0;st.sel=null;st.full=false;updateTabs();buildSvg();buildDots();renderStep();centerSvg();syncUrl(push);}
+/* on narrow screens, scroll the diagram frame so the drawn constructs are centred */
+function centerSvg(){var box=$('svgbox'),svg=$('svgwrap').firstChild;if(!svg||box.scrollWidth<=box.clientWidth+2){return;}var F=fig(),xs=F.nodes.map(function(n){return n.xy[0];}),mid=(Math.min.apply(null,xs)+Math.max.apply(null,xs))/2;
+  box.scrollLeft=Math.max(0,mid/F.w*svg.getBoundingClientRect().width-box.clientWidth/2);}
+window.addEventListener('load',centerSvg);
+function setStep(i,push){st.i=i;st.sel=null;renderStep();syncUrl(push);}
+function go(d){var n=st.i+d;if(n<0||n>=slides().length){return;}setStep(n,true);}
+function applyHash(){var r=parseHash(location.hash);if(!r){return;}
+  if(r.key!==st.key){setTab(r.key,r.i,false);}else if(r.i!==st.i){setStep(r.i,false);}
+  syncUrl(false);}
+window.addEventListener('popstate',applyHash);
+window.addEventListener('hashchange',applyHash);
+$('back').addEventListener('click',function(){go(-1);});
+$('next').addEventListener('click',function(){go(1);});
+$('full').addEventListener('click',function(){st.full=!st.full;
+  if(st.sel&&st.sel.type==='study'&&!studyRowsShown(st.sel.ref).length){st.sel=null;}renderSel();});
+$('clear').addEventListener('click',function(){if(!st.sel){return;}st.sel=null;renderSel();});
+$('q').addEventListener('input',function(){renderTable();layout();});
+$('viewtable').addEventListener('click',function(){$('evidence').scrollIntoView({behavior:prefersReduced()?'auto':'smooth',block:'start'});$('evh').focus({preventScroll:true});});
+document.addEventListener('keydown',function(ev){
+  if(ev.key==='Escape'){if(POP){ev.preventDefault();closePop(true);return;}if(ev.target&&ev.target.id==='q'){return;}if(st.sel){st.sel=null;renderSel();}return;}
+  if(ev.key!=='ArrowRight'&&ev.key!=='ArrowLeft'){return;}
+  if(ev.defaultPrevented||ev.altKey||ev.ctrlKey||ev.metaKey||ev.shiftKey){return;}
+  var t=ev.target;if(t&&t.closest&&t.closest('input,textarea,select,[contenteditable="true"],#tablewrap,[role="tab"],#sbody,#pop')){return;}
+  go(ev.key==='ArrowRight'?1:-1);});
+
+/* ---------- study popover ---------- */
+function openPop(b,ref){closePop(false);var doc=DATA.docs[ref]||{},p=$('pop');
+  $('popt').textContent='Study '+ref;$('popc').textContent=doc.cite||'';
+  var a=$('popa');if(doc.doi){a.href=doc.doi;a.hidden=false;}else{a.removeAttribute('href');a.hidden=true;}
+  var n=studyRowsShown(ref).length,pb=$('popb'),selNow=st.sel&&st.sel.type==='study'&&st.sel.ref===ref;
+  pb.hidden=!n;pb.textContent=selNow?'Stop showing this study\'s excerpts':'Show this study\'s excerpts ('+n+')';
+  $('popn').textContent=n?'':'This study has no coded excerpts on the arrows shown.';$('popn').hidden=!!n;
+  POP={anchor:b,ref:ref};b.setAttribute('aria-expanded','true');p.hidden=false;placePop();
+  var f=!a.hidden?a:(!pb.hidden?pb:$('popx'));f.focus({preventScroll:true});}
+function placePop(){if(!POP){return;}var p=$('pop'),r=POP.anchor.getBoundingClientRect(),body=$('sbody').getBoundingClientRect();
+  if(r.bottom<body.top-2||r.top>body.bottom+2){closePop(false);return;}
+  var w=p.offsetWidth,ph=p.offsetHeight,vw=document.documentElement.clientWidth,left=Math.min(Math.max(8,r.left-16),vw-w-8),top=r.bottom+6;
+  if(top+ph>window.innerHeight-4&&r.top-ph-6>4){top=r.top-ph-6;}
+  p.style.left=(left+window.pageXOffset)+'px';p.style.top=(top+window.pageYOffset)+'px';}
+function closePop(refocus){if(!POP){return;}var b=POP.anchor;POP=null;$('pop').hidden=true;b.setAttribute('aria-expanded','false');if(refocus&&document.contains(b)){b.focus({preventScroll:true});}}
+$('popx').addEventListener('click',function(){closePop(true);});
+$('popb').addEventListener('click',function(){if(!POP){return;}var ref=POP.ref;closePop(true);pickStudy(ref);});
+document.addEventListener('click',function(ev){if(POP&&!$('pop').contains(ev.target)&&ev.target!==POP.anchor){closePop(false);}});
+document.addEventListener('focusin',function(ev){if(POP&&!$('pop').contains(ev.target)&&ev.target!==POP.anchor){closePop(false);}});
+document.addEventListener('scroll',function(){if(POP){placePop();}},true);
+
+/* ---------- layout, embedding ---------- */
+var INTRO_OPEN=false;
+function layout(){var svg=$('svgwrap').firstChild;
+  var shortWin=!EMBED&&window.innerWidth>900&&window.innerHeight<820,ip=$('introp'),im=$('intromore');
+  ip.classList.toggle('clamp',shortWin&&!INTRO_OPEN);im.hidden=!shortWin;im.textContent=INTRO_OPEN?'Show less':'Show more';im.setAttribute('aria-expanded',INTRO_OPEN?'true':'false');
+  if(svg){if(EMBED||window.innerWidth<=900){svg.style.maxHeight='';}
+    else{var map=$('mapcard'),other=map.offsetHeight-svg.getBoundingClientRect().height,top=$('stage').getBoundingClientRect().top+window.pageYOffset;
+      var avail=window.innerHeight-top-14-other;svg.style.maxHeight=Math.max(320,Math.floor(avail))+'px';}}
+  var nav=document.querySelector('.nav'),dots=$('dots');nav.classList.remove('compact');if(dots.offsetParent&&dots.scrollWidth>dots.clientWidth+1){nav.classList.add('compact');}
+  var box=$('svgbox');$('swipe').hidden=!(box.scrollWidth>box.clientWidth+2);
+  if(POP){placePop();}
+  postHeight();}
+var lastH=-1;
+function postHeight(){if(!EMBED){return;}var hgt=Math.ceil($('wrap').getBoundingClientRect().height);lastH=hgt;
+  try{window.parent.postMessage({type:'cld-height',height:hgt},'*');}catch(e){}}
+window.addEventListener('resize',function(){layout();});
+window.addEventListener('load',function(){lastH=-1;layout();});
+if(EMBED&&window.ResizeObserver){new ResizeObserver(function(){postHeight();}).observe($('wrap'));}
+if(document.fonts&&document.fonts.ready){document.fonts.ready.then(function(){layout();});}
+
+$('intromore').addEventListener('click',function(){INTRO_OPEN=!INTRO_OPEN;layout();});
+(function init(){if(SINGLE){st.key=SINGLE;}var r=parseHash(location.hash);if(r){st.key=r.key;st.i=r.i;}
+  buildTabs();updateTabs();buildSvg();buildDots();renderStep();centerSvg();syncUrl(false);})();
+})();
+</script>
+</body>
+</html>
